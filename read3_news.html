@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/training.png"></div>
+
+        <div class="news-content">
+            <div class="category">Breaking News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Intensive Training Camp Underway</h1>
+
+            <div class="description">
+                <p>The University Basketball Club has officially kicked off a rigorous <span class="highlight">week-long intensive training camp</span> designed to take the team’s performance to the next level as the season approaches.</p>
+
+                <p>With the Inter-College Basketball Championship and other key fixtures on the horizon, coaches have implemented a high-intensity program focusing on skill refinement, physical conditioning, tactical execution, and mental toughness. Daily sessions include early-morning conditioning runs, shooting accuracy drills, defensive positioning work, fast-break simulations, and full-court scrimmages that closely mimic real-game pressure.</p>
+
+                <p>A major emphasis this camp is on <span class="highlight">team chemistry</span> and communication. Players are being pushed through complex teamwork drills, pick-and-roll variations, zone defense breakdowns, and late-game situational plays to ensure seamless coordination when it matters most.</p>
+
+                <p>Captain Aashutosh and the senior players are leading by example, while younger squad members are getting valuable reps to build confidence and adaptability. Coaches report strong energy, focused attitudes, and noticeable improvements already visible in just the first few days.</p>
+
+                <p>The club invites the university community to stay connected during this crucial preparation phase. Practice highlights, behind-the-scenes moments, player interviews, and training updates will be regularly shared on the official social media channels, university sports portal, and club WhatsApp groups. Your likes, shares, and messages of support go a long way in boosting team morale!</p>
+
+                <p>This camp is laying the foundation for what promises to be an exciting and competitive season. The hard work happening right now will show on the court — let’s get ready to cheer them on.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>New Team Captain Announced</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>New Training Facility Opens</h4>
+                    <span>Jan 25, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Season Finals Prep</h4>
+                    <span>Jan 26, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

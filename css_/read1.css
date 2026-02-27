@@ -1,0 +1,208 @@
+/* Modern Article Styles */
+:root {
+    --primary: #ffcc00;
+    --accent: #102e4f;
+    --text-main: #222;
+    --text-body: #444;
+    --bg-light: #f8f9fa;
+    --white: #fff;
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.06);
+    --radius-card: 16px;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    /* Using Poppins for body too for modern look, or Roboto/Inter */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-light);
+    color: var(--text-body);
+    line-height: 1.8;
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--accent);
+    position: absolute;
+    top: 30px;
+    left: 5%;
+    z-index: 10;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.back-btn:hover {
+    background: var(--accent);
+    color: var(--white);
+    transform: translateX(-5px);
+}
+
+.news-section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto 60px;
+    background: var(--white);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    animation: slideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Hero Image */
+.news-image {
+    height: 400px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=2000');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    width: 100%;
+}
+
+.news-content {
+    padding: 3rem 10%;
+    margin-top: -60px;
+    /* Overlap effect */
+    position: relative;
+    background: var(--white);
+    border-radius: 30px 30px 0 0;
+    z-index: 2;
+}
+
+/* Typography */
+.category {
+    background: var(--primary);
+    color: #000;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+.date {
+    display: block;
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.headline {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+.description p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-body);
+}
+
+.highlight {
+    color: var(--accent);
+    background: linear-gradient(120deg, rgba(255, 204, 0, 0.3) 0%, rgba(255, 204, 0, 0.3) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 40%;
+    background-position: 0 90%;
+    font-weight: 600;
+}
+
+/* Related News Section */
+.related-section {
+    padding: 3rem 10%;
+    background: #fafafa;
+    border-top: 1px solid #eee;
+}
+
+.related-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--accent);
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.related-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.related-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.related-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent);
+}
+
+.related-card span {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* Keyframes */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .news-image {
+        height: 300px;
+    }
+
+    .headline {
+        font-size: 2rem;
+    }
+
+    .news-content {
+        padding: 2rem 5%;
+    }
+
+    .back-btn {
+        margin-left: 0;
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+}

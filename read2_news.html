@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets//coach1.png"></div>
+
+        <div class="news-content">
+            <div class="category">Breaking News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">New Team Captain Announced</h1>
+
+            <div class="description">
+                <p>The University Basketball Club is thrilled to announce that <span class="highlight">Aashutosh</span> has been appointed as the new team captain for the upcoming season.</p>
+
+                <p>Known for his exceptional leadership both on and off the court, Aashutosh has consistently demonstrated strong decision-making, dedication, and the ability to inspire his teammates. His calm demeanor under pressure combined with a deep understanding of the game makes him the ideal choice to lead the squad into a highly competitive season.</p>
+
+                <p>Over the past months, Aashutosh has been a cornerstone of the team — contributing crucial points, organizing plays, mentoring younger players, and setting a powerful example through work ethic and sportsmanship. Coaches and teammates alike have praised his natural ability to unite the group and elevate performance during critical moments.</p>
+
+                <p>Under his captaincy, the team is expected to build on its strengths, refine strategies, and chase ambitious goals in the upcoming Inter-College Basketball Championship and other major tournaments. This leadership transition marks an exciting new chapter for the club.</p>
+
+                <p>We invite the entire university community — students, faculty, alumni, and supporters — to rally behind Captain Aashutosh and the team. Your encouragement and energy will play a vital role as we push forward with pride and determination.</p>
+
+                <p>Stay tuned to the club’s social media channels, university sports portal, and official WhatsApp groups for updates on training progress, match schedules, and ways to show your support.</p>
+
+                <p>With Aashutosh leading the way — let’s make this season unforgettable.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>New Training Facility Opens</h4>
+                    <span>Jan 25, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Coach Interview</h4>
+                    <span>Jan 24, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Season Finals Prep</h4>
+                    <span>Jan 26, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

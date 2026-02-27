@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBA Games Carousel</title>
+<style>
+  body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 20px; 
+    background: #f0f0f0; 
+  }
+  h2 { text-align: center; }
+  .carousel-container {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    margin: 20px auto;
+  }
+  .carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 15px;
+    padding: 10px 0;
+    scrollbar-width: none; /* Hide scrollbar in Firefox */
+  }
+  .carousel::-webkit-scrollbar { 
+    display: none; /* Hide scrollbar in Chrome/Safari */
+  }
+  .card {
+    flex: 0 0 300px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    min-width: 300px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  .teams {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 15px 0;
+  }
+  .team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .score {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 8px 0;
+  }
+  .record {
+    font-size: 16px;
+    color: #333;
+    margin: 0 20px;
+  }
+  .logo {
+    width: 70px;
+    height: 70px;
+    background: #e0e0e0; /* Placeholder for team logo */
+    border-radius: 50%;
+    margin-bottom: 8px;
+  }
+  .betting {
+    font-size: 13px;
+    color: #444;
+  }
+  .scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .left-btn { left: 10px; }
+  .right-btn { right: 10px; }
+  .scroll-btn:hover { background: rgba(0,0,0,0.8); }
+</style>
+</head>
+<body>
+
+<h2>NBA Games Schedule</h2>
+
+<div class="carousel-container">
+  <button class="scroll-btn left-btn" onclick="scrollCarousel(-1)">&lt;</button>
+  
+  <div class="carousel" id="carousel">
+    
+    <!-- Game 1 -->
+    <div class="card">
+      <div class="header">
+        <span>SUN, 6:15 AM GMT+5:45</span>
+        <span>FDSS</span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>ATL</span>
+          <div class="score">9</div>
+        </div>
+        <div class="record">20-15</div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>TOR</span>
+        </div>
+      </div>
+      <div class="betting">ATL -3.5 • O/U 236.5</div>
+    </div>
+    
+    <!-- Game 2 -->
+    <div class="card">
+      <div class="header">
+        <span>SUN, 6:45 AM GMT+5:45</span>
+        <span>FDSS</span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>CHA</span>
+          <div class="score">11-23</div>
+        </div>
+        <div class="record">17-17</div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>CHI</span>
+        </div>
+      </div>
+      <div class="betting">CHA +2.5 • O/U 238.5</div>
+    </div>
+    
+    <!-- Game 3 -->
+    <div class="card">
+      <div class="header">
+        <span>SUN, 6:45 AM GMT+5:45</span>
+        <span>FDSS</span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>POR</span>
+          <div class="score">15-20</div>
+        </div>
+        <div class="record">25-9</div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>SA</span>
+        </div>
+      </div>
+      <div class="betting">POR +8.5 • O/U 236.5</div>
+    </div>
+    
+    <!-- Game 4 -->
+    <div class="card">
+      <div class="header">
+        <span>SUN, 7:15 AM GMT+5:45</span>
+        <span>KUNP</span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>HOU</span>
+          <div class="score">21-10</div>
+        </div>
+        <div class="record">12-23</div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>DAL</span>
+        </div>
+      </div>
+      <div class="betting">HOU -8.5 • O/U 226.5</div>
+    </div>
+    
+    <!-- Game 5 -->
+    <div class="card">
+      <div class="header">
+        <span>SUN, 9:15 AM GMT+5:45</span>
+        <span>SCHN</span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>BOS</span>
+          <div class="score">21-12</div>
+        </div>
+        <div class="record">12-21</div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>LAC</span>
+        </div>
+      </div>
+      <div class="betting">BOS -1.5 • O/U 220.5</div>
+    </div>
+    
+    <!-- Final Game -->
+    <div class="card">
+      <div class="header">
+        <span>FINAL</span>
+        <span></span>
+      </div>
+      <div class="teams">
+        <div class="team">
+          <div class="logo"></div>
+          <span>SA</span>
+          <div class="score">123</div>
+        </div>
+        <div class="team">
+          <div class="logo"></div>
+          <span>IND</span>
+          <div class="score">113</div>
+        </div>
+      </div>
+      <div class="betting">BKN</div>
+    </div>
+    
+  </div>
+  
+  <button class="scroll-btn right-btn" onclick="scrollCarousel(1)">&gt;</button>
+</div>
+
+<script>
+  const carousel = document.getElementById('carousel');
+  function scrollCarousel(direction) {
+    const scrollAmount = 320; // Card width + gap
+    carousel.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+  }
+</script>
+
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

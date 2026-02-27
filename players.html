@@ -1,0 +1,848 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Players | University Basketball Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!--Link  for iconscout-->
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+  <link rel="stylesheet" href="/css_/player_style.css">
+    
+<link rel="icon" type="image/png" href="assets/UBC-logo.png">
+
+
+<link rel="stylesheet" href="/css_/responsive.css">
+</head>
+<body>
+
+  <title>UBC-Sport Organization</title>
+  <link rel="stylesheet" href="/css_/indexx.css">
+  <script src="/script_file/home.js"></script>
+  <script src="/script_file/player_script.js"></script>
+  </head>
+
+  <body>
+    <div class="nav">
+      <div class="logo"><a href="index.html"><img src="assets/UBC-logo.png"></a></div>
+      <div class="center-nav">
+        <nav class="nav-bar">
+                <ul id="nav-links">
+                    <li><a href="index.html" class="">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="about.html" class="active-underline-about">About <i class="fa fa-chevron-down"
+                                aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="history.html">Our History</a></li>
+                            <li><a href="mission.html">Mission & Vision</a></li>
+                            <li><a href="leadership.html">Leadership</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="ubc_cup.html" class="active-underline-ubc">UBC Cup <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="ubc_cup.html#current-season">Current Season</a></li>
+                            <li><a href="ubc_cup.html#cup-schedule">Schedule</a></li>
+                            <li><a href="ubc_cup.html#highlights">Highlights</a></li>
+                            <li><a href="ubc_cup.html#past-winners">Past Winners</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="news.html" class="active-underline-news">News <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="news.html">Home</a></li>
+                            <li><a href="news.html#featured">Featured Story</a></li>
+                            <li><a href="news.html#team-news">Team News</a></li>
+                            <li><a href="news.html#match-report">Club Announcement</a></li>
+                            <li><a href="news.html#upcoming-events">Upcoming Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="teams.html" class="active-underline-teams">Teams <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="teams.html">Teams Home</a></li>
+                            <li><a href="teams.html#women">Women's Team</a></li>
+                            <li><a href="teams.html#men">Men's Team</a></li>
+                            <li><a href="teams.html#coaches">Coach</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="players.html" class="active-underline-players active">Players <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="players.html">Players Directory</a></li>
+                            <li><a href="players.html#season-leaders">Top Scorers</a></li>
+                            <li><a href="players.html#awards">Awards</a></li>
+                            <li><a href="teams.html">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="schedule.html" class="active-underline-schedule">Schedule <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="schedule.html#key-dates">Key Dates</a></li>
+                            <li><a href="schedule.html#league-pass">League Pass Schedule</a></li>
+                            <li><a href="watch.html">Watch</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="watch.html" class="active-underline-watch">Watch <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="watch.html#ubc-tv">UBC TV</a></li>
+                            <li><a href="watch.html#featured">Featured</a></li>
+                            <li><a href="watch.html#cup-action">UBC CUP</a></li>
+                            <li><a href="watch.html#watch-highlights">Highlights</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="join_club.html" class="">Join Club</a></li>
+                </ul>
+            </nav>
+
+
+
+
+      </div>
+      <div class="right-nav">
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+
+            
+            <div class="ubc-reward-hub">
+                <div class="hub-main">
+                    <i class="fas fa-coins hub-icon-primary"></i>
+                    <span class="hub-points-val">0</span>
+                    <i class="fa fa-chevron-down hub-arrow"></i>
+                </div>
+                <div class="hub-dropdown">
+                    <a href="hoops_game.html" class="hub-item">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Play Hoops Game</span>
+                    </a>
+                    <a href="store.html" class="hub-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Redeem points</span>
+                    </a>
+                </div>
+            </div>
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+            
+            
+            <button class="nav-league"><a href="league.html">League Pass</a></button>
+            <a href="store.html" class="store-link">Store</a>
+            <a href="sign_in.html" class="signin-link">Sign in</a>
+            
+</div>
+    </div>
+    <section class="players-hero">
+
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="/assets/baskett.mp4" type="video/mp4">
+      </video>
+
+      <div class="hero-text">
+        <h1>Meet Our Players</h1>
+        <p>Talent, Discipline & Team Spirit</p>
+      </div>
+
+    </section>
+
+    <section class="players-profiles">
+
+      <h2>Featured Players</h2>
+
+      <div class="profiles-grid">
+
+        <!-- Player 1 -->
+        <div class="profile-row">
+          <img src="assets/dilaney.png">
+          <div class="profile-info">
+            <h3>Dilaney Gibb</h3>
+            <h4>Point Guard</h4>
+            <div class="mini-stats">
+              <span>PPG: 18.2</span>
+              <span>Height: 5'11"</span>
+              <span>Age: 22</span>
+            </div>
+            <p>Fast playmaker with strong court vision and ball control.</p>
+          </div>
+        </div>
+
+        <!-- Player 2 -->
+        <div class="profile-row">
+          <img src="assets/booker.png">
+          <div class="profile-info">
+            <h3>Devin Booker</h3>
+            <h4>Shooting Guard</h4>
+            <div class="mini-stats">
+              <span>PPG: 27.4</span>
+              <span>Height: 6'5"</span>
+              <span>Age: 27</span>
+            </div>
+            <p>Elite scorer with excellent shooting accuracy.</p>
+          </div>
+        </div>
+
+        <!-- Player 3 -->
+        <div class="profile-row">
+          <img src="assets/david.png">
+          <div class="profile-info">
+            <h3>David Lee</h3>
+            <h4>Center</h4>
+            <div class="mini-stats">
+              <span>Rebounds: 11.3</span>
+              <span>Height: 6'9"</span>
+              <span>Age: 29</span>
+            </div>
+            <p>Defensive anchor with strong rebounding.</p>
+          </div>
+        </div>
+
+        <!-- Player 4 -->
+        <div class="profile-row">
+          <img src="assets/candace.png">
+          <div class="profile-info">
+            <h3>Candace Parker</h3>
+            <h4>Power Forward</h4>
+            <div class="mini-stats">
+              <span>Rebounds: 10.8</span>
+              <span>Assists: 4.2</span>
+              <span>Rank: PF-1</span>
+            </div>
+            <p>Versatile forward with strong court vision.</p>
+          </div>
+        </div>
+
+        <!-- Player 5 -->
+        <div class="profile-row">
+          <img src="assets/brittney.png">
+          <div class="profile-info">
+            <h3>Brittney Griner</h3>
+            <h4>Center</h4>
+            <div class="mini-stats">
+              <span>Blocks: 3.1</span>
+              <span>Rebounds: 11.6</span>
+              <span>FG%: 62%</span>
+            </div>
+            <p>Dominant rim protector and inside scorer.</p>
+          </div>
+        </div>
+
+        <!-- Player 6 -->
+        <div class="profile-row">
+          <img src="assets/trey.png">
+          <div class="profile-info">
+            <h3>Trey Johnson</h3>
+            <h4>Point Guard</h4>
+            <div class="mini-stats">
+              <span>Assists: 9.3</span>
+              <span>Steals: 2.1</span>
+              <span>Ratio: 3.4</span>
+            </div>
+            <p>Controls tempo and leads offensive plays.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <script src="js/script.js"></script>
+
+    <section class="top-players">
+
+      <h2>Top Players</h2>
+
+      <div class="top-grid">
+
+        <!-- CARD 1 -->
+        <div class="top-card">
+          <h4>TOP SCORER</h4>
+          <img src="assets/booker.png" class="top-photo">
+          <h3>Devin Booker</h3>
+          <span>27.4 PPG</span>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="top-card">
+          <h4>BEST DEFENDER</h4>
+          <img src="assets/brittney.png" class="top-photo">
+          <h3>Brittney Griner</h3>
+          <span>3.1 Blocks</span>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="top-card">
+          <h4>TOP PLAYMAKER</h4>
+          <img src="assets/trey.png" class="top-photo">
+          <h3>Trey Johnson</h3>
+          <span>9.3 Assists</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="highlights">
+      <h2>Player Highlights</h2>
+
+      <div class="video-grid">
+        <!-- Booker video -->
+        <iframe id="booker-video" src="https://www.youtube.com/embed/v-dAMLaMuEg" allowfullscreen>
+        </iframe>
+
+        <iframe src="https://www.youtube.com/embed/xDt9lRpe-R4" title="YouTube video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+
+        <iframe src="https://www.youtube.com/embed/XazZ4jvQKj0" title="YouTube video player" allowfullscreen>
+        </iframe>
+
+        <iframe src="https://www.youtube.com/embed/zYojoHiUAh4" title="YouTube video player" allowfullscreen>
+        </iframe>
+
+        <iframe src="https://www.youtube.com/embed/iba88M7hX2I" title="YouTube video player" allowfullscreen>
+        </iframe>
+
+      </div>
+    </section>
+
+    <section class="schedule">
+      <h2>Upcoming Matches</h2>
+
+      <div class="match-list">
+
+        <div class="match">
+          <img src="assets/battle.png" alt="Lakers vs Suns">
+          <span>Feb 10</span>
+          <p>Lakers vs Suns</p>
+          <a href="player_detail1.html" class="details-btn">Details</a>
+        </div>
+
+        <div class="match">
+          <img src="assets/battle1.png" alt="Warriors vs Celtics">
+          <span>Feb 14</span>
+          <p>Warriors vs Celtics</p>
+          <a href="player_detail1.html" class="details-btn">Details</a>
+        </div>
+
+        <div class="match">
+          <img src="assets/battle2.png" alt="Bulls vs Heat">
+          <span>Feb 18</span>
+          <p>Bulls vs Heat</p>
+          <a href="player_detail1.html" class="details-btn">Details</a>
+        </div>
+
+      </div>
+    </section>
+    <section class="ready-banner">
+      <h2 class="ready-text">Are You Ready For The Showdown?</h2>
+      <p class="ready-sub">Big plays. Big moments. Don't miss it.</p>
+    </section>
+    <script src="js/script.js"></script>
+
+    <section class="season-leaders" id="season-leaders">
+
+      <h2>Top Scorers</h2>
+
+      <div class="leaders-list">
+
+        <div class="leader-row">
+          <span class="stat">Points Leader</span>
+          <span class="name">Devin Booker</span>
+          <span class="value">27.4 PPG</span>
+        </div>
+
+        <div class="leader-row">
+          <span class="stat">Assists Leader</span>
+          <span class="name">Chris Paul</span>
+          <span class="value">9.3 APG</span>
+        </div>
+
+        <div class="leader-row">
+          <span class="stat">Rebounds Leader</span>
+          <span class="name">Anthony Davis</span>
+          <span class="value">12.1 RPG</span>
+        </div>
+
+        <div class="leader-row">
+          <span class="stat">Blocks Leader</span>
+          <span class="name">Brittney Griner</span>
+          <span class="value">3.1 BPG</span>
+        </div>
+
+        <div class="leader-row">
+          <span class="stat">Steals Leader</span>
+          <span class="name">Jrue Holiday</span>
+          <span class="value">2.4 SPG</span>
+        </div>
+
+      </div>
+
+    </section>
+    <section class="quote-strip">
+      <h2 class="quote-text">
+        Hustle beats talent when talent doesn’t hustle.
+      </h2>
+    </section>
+
+    <section class="ultimate-players">
+
+      <h2 class="ultimate-title">Ultimate Players of UBC</h2>
+
+      <div class="scroll-wrap">
+        <div class="scroll-track">
+
+          <img src="assets/curry.png">
+          <img src="assets/tatum.png">
+          <img src="assets/booker.png">
+          <img src="assets/klay.png">
+          <img src="assets/brown.png">
+          <img src="assets/green.png">
+          <img src="assets/holiday.png">
+
+          <!-- duplicate for smooth infinite scroll -->
+          <img src="assets/curry.png">
+          <img src="assets/tatum.png">
+          <img src="assets/booker.png">
+          <img src="assets/klay.png">
+          <img src="assets/brown.png">
+          <img src="assets/green.png">
+          <img src="assets/holiday.png">
+
+        </div>
+      </div>
+
+    </section>
+    <div class="players-header" id="players-header">
+      <h2>Players Directory</h2>
+    </div>
+    <!-- PLAYER GRID -->
+    <div class="players-container">
+
+      <!-- PLAYER 1 -->
+      <div class="card">
+        <img src="assets/brittney.png" alt="player">
+        <h2>#7 Brittney Griner</h2>
+        <p>Center</p>
+        <div class="stats">Avg: 17 PPG | 7 Rebounds | 2 blocks</div>
+      </div>
+
+      <!-- PLAYER 2 -->
+      <div class="card">
+        <img src="assets/david.png" alt="player">
+        <h2>#12 David Lee</h2>
+        <p>Center</p>
+        <div class="stats">Avg: 19 PPG | 11 Rebounds | 2 Blocks</div>
+      </div>
+
+      <!-- PLAYER 3 -->
+      <div class="card">
+        <img src="assets/dilaney.png" alt="player">
+        <h2>#34 Dilaney Gib</h2>
+        <p>Point Guard</p>
+        <div class="stats">Avg: 16 PPG | 8 Assists | 2 Steals</div>
+      </div>
+
+      <!-- PLAYER 4 -->
+      <div class="card">
+        <img src="assets/stewart.png" alt="player">
+        <h2>#23 Breanna Stewart</h2>
+        <p>Power Forward</p>
+        <div class="stats">Avg: 21 PPG | 9 Rebounds | 2 Blocks</div>
+      </div>
+
+      <!-- PLAYER 5 -->
+      <div class="card">
+        <img src="assets/zach.png" alt="player">
+        <h2>#8 Zach Lavine</h2>
+        <p>Shooting Guard</p>
+        <div class="stats">Avg: 24 PPG | 9 Rebounds | 5 Assists</div>
+      </div>
+
+      <!-- PLAYER 6 -->
+      <div class="card">
+        <img src="assets/wiggins.png" alt="player">
+        <h2>#22 Andrew Wiggings</h2>
+        <p>Small Forward</p>
+        <div class="stats">Avg: 18 PPG | 4 Rebounds | 2 Assists</div>
+      </div>
+
+      <!-- PLAYER 7 -->
+      <div class="card">
+        <img src="assets/tatum.png" alt="player">
+        <h2>#1 Jayson Tatum</h2>
+        <p>Small Forward | Power Forwsard</p>
+        <div class="stats">Avg: 27 PPG | 8 Rebounds | 4 Assists</div>
+      </div>
+
+      <!-- PLAYER 8 -->
+      <div class="card">
+        <img src="assets/robinson.png" alt="player">
+        <h2>#50 David Robinson</h2>
+        <p>Center</p>
+        <div class="stats">Avg: 21 PPG | 10 Rebounds | 3 Assists</div>
+      </div>
+
+      <!-- PLAYER 9 -->
+      <div class="card">
+        <img src="assets/rui.png" alt="player">
+        <h2>#28 Rui Hachimura</h2>
+        <p>Small Forward | Power Forwsard</p>
+        <div class="stats">Avg: 13 PPG | 4 Rebounds | 1 Assists</div>
+      </div>
+
+      <!-- PLAYER 10 -->
+      <div class="card">
+        <img src="assets/butler.png" alt="player">
+        <h2>#22 Jimmy Butler</h2>
+        <p>Small Forward | Shooting Guard</p>
+        <div class="stats">Avg: 22 PPG | 6 Rebounds | 5 Assists</div>
+
+      </div>
+    </div>
+
+
+
+    <section class="awards" id="awards">
+      <h1 class="section-title">Season Awards</h1>
+
+      <div class="awards-grid">
+
+        <div class="award-card">
+          <img src="assets/award.png" alt="MVP">
+          <div class="award-content">
+            <span class="award-date">MVP</span>
+            <h2>#23 Brittney Carter</h2>
+          </div>
+        </div>
+
+        <div class="award-card">
+          <img src="assets/award1.png" alt="Defensive">
+          <div class="award-content">
+            <span class="award-date">Defensive Player</span>
+            <h2>#22 Jimmy Butler</h2>
+          </div>
+        </div>
+
+        <div class="award-card">
+          <img src="assets/award3.png" alt="Rookie">
+          <div class="award-content">
+            <span class="award-date">Rookie of the Year</span>
+            <h2>#28 Rui Hachimura</h2>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="side-quote">
+      <div class="quote-content">
+        <p>
+          “Champions are built in the offseason and revealed in the spotlight.”
+        </p>
+      </div>
+    </section>
+    <footer>
+      <section class="footer-section">
+        <div class="first-row">
+          <p>UNIVERSITY BASKETBALL CLUB</p><br>
+          <pre>
+The University Basketball Club (UBC) 
+is a premier collegiate basketball
+program dedicated to excellence,teamwork,
+and personal growth.Founded over a decade
+ago, we've grown into one of the most 
+
+competitive and respected clubs on campus,
+fostering talent and passion for the game.</pre>
+        </div>
+        <div class="second-row">
+          <p>QUICK LINKS</p><br>
+          <div class="footer-links-list">
+            <a href="teams.html" id="footer-ouick-links">Our Teams</a><br>
+            <a href="ubc_cup.html" id="footer-ouick-links">UBC Cup</a><br>
+            <a href="news.html" id="footer-ouick-links">Latest News</a><br>
+            <a href="schedule.html" id="footer-ouick-links">Schedule</a><br>
+            <a href="watch.html" id="footer-ouick-links">Watch Live</a><br>
+            <a href="join_club.html" id="footer-ouick-links">Join Us</a><br>
+            <a href="sign_in.html" id="footer-ouick-links">Contact</a>
+            
+          </div>
+        </div>
+        <div class="third-row">
+          <p>CONTACT INFO</p><br>
+          <pre>University Basketball Club,
+New York,
+USA
+
+Email: <span style="color: blue;">info@ubcbasketball.com</span>
+Phone: +122 1234567890
+Location: University Collage 
+New York, USA</pre>
+        </div>
+
+        <div class="fourth-row">
+          <p>FOLLOW US</p><br>
+          <pre>Stay connected with UBC on social
+media for the latest updates and 
+behind the scenes content.</pre>
+        </div>
+
+        <div class="fifth-row">
+          <pre>Customer Support</pre>
+          <span style="color: blue;">customersupport@gmail.com</span>
+
+        </div>
+        <div class="sixth-row">
+            <p>OUR LOCATION</p><br>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1992.110594301!2d101.69931726058097!3d3.0485646342603407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc362abd08e7d3%3A0x232e1ff54020349a!2sAsia%20Pacific%20University%20of%20Technology%20%26%20Innovation%20(APU)!5e0!3m2!1sen!2smy!4v1740427382023!5m2!1sen!2smy" width="200" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section><br>
+      <hr style="margin-left: 4%; margin-right:3%;">
+
+      <!-- Scroll to Top Button -->
+      
+
+      <div class="last-column-footer">© 2026 University Basketball Club. All Rights Reserved <br>
+        <p>Privacy Policy | USA | Privacy Statement |
+          Colorado Consumer | Privacy Statement|
+          California Consumer Privacy Statement
+          Terms of Use
+
+          Cookie Policy
+          Accessibility and Captions
+          Customer Support
+          Manage Preferences
+          If you are having difficulty accessing any content on this website, please visit our Accessibility page.
+        </p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/nba" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/nba/" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://snapchat.com/add/yourclub" target="_blank" aria-label="Snapchat">
+            <i class="fab fa-snapchat-ghost"></i>
+          </a>
+          <a href="https://x.com/yourclub" target="_blank" aria-label="X (Twitter)">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com/results?search_query=NBA" target="_blank" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script_file/chatbot.js"></script>
+  
+<script>
+(function() {
+    // Hamburger toggle
+    var hambBtn = document.getElementById('hamburger-btn');
+    var centerNav = document.querySelector('.center-nav');
+    if (hambBtn && centerNav) {
+        hambBtn.addEventListener('click', function () {
+            centerNav.classList.toggle('active');
+            var icon = hambBtn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+        // Close when any link is clicked
+        centerNav.querySelectorAll('a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                centerNav.classList.remove('active');
+                var icon = hambBtn.querySelector('i');
+                if (icon) {
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                }
+            });
+        });
+    }
+
+    // Dropdown toggle on tap (mobile)
+    document.querySelectorAll('.has-dropdown').forEach(function(item) {
+        var link = item.querySelector(':scope > a');
+        if (link) {
+            link.addEventListener('click', function(e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    item.classList.toggle('open');
+                }
+            });
+        }
+    });
+})();
+</script>
+
+
+<script>
+/* ── UBC Mobile Nav ── */
+(function () {
+    function initMobileNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var nav = document.querySelector('.center-nav');
+        if (!btn || !nav) return;
+
+        btn.addEventListener('click', function () {
+            nav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) { icon.classList.toggle('fa-bars'); icon.classList.toggle('fa-times'); }
+        });
+
+        nav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    nav.classList.remove('active');
+                    var icon = btn.querySelector('i');
+                    if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                }
+            });
+        });
+
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var link = item.querySelector(':scope > a');
+            if (!link) return;
+            link.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    // Close siblings
+                    document.querySelectorAll('.has-dropdown.open').forEach(function (other) {
+                        if (other !== item) other.classList.remove('open');
+                    });
+                    item.classList.toggle('open');
+                }
+            });
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMobileNav);
+    } else {
+        initMobileNav();
+    }
+})();
+</script>
+
+<script>
+/* UBC-NAV-MOBILE-v3 - DO NOT DUPLICATE */
+(function () {
+    function initNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var centerNav = document.querySelector('.center-nav');
+        if (!btn || !centerNav) return;
+
+        // Toggle full nav open/close
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            centerNav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+
+        // Close nav when a non-dropdown link is clicked
+        centerNav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    // Only close if it is NOT a dropdown trigger
+                    var parentLi = a.parentElement;
+                    var isDropdownTrigger = parentLi && parentLi.classList.contains('has-dropdown');
+                    if (!isDropdownTrigger) {
+                        centerNav.classList.remove('active');
+                        var icon = btn.querySelector('i');
+                        if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                    }
+                }
+            });
+        });
+
+        // Dropdown tap-to-open (uses .active class - matches existing CSS)
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var trigger = item.querySelector(':scope > a');
+            if (!trigger) return;
+            trigger.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = item.classList.contains('active');
+                    // Close all open dropdowns first
+                    document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                        o.classList.remove('active');
+                    });
+                    // Toggle clicked one
+                    if (!isOpen) {
+                        item.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Close nav when clicking outside
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('.nav')) {
+                centerNav.classList.remove('active');
+                document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                    o.classList.remove('active');
+                });
+                var icon = btn.querySelector('i');
+                if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+            }
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initNav);
+    } else {
+        initNav();
+    }
+})();
+</script>
+<button class="scroll-to-top" title="Scroll to Top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 15l-6-6-6 6"></path>
+        </svg>
+      </button>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

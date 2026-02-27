@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/clean.png" alt="celebration"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Players Lead Community Clean-Up Drive</h1>
+
+            <div class="description">
+                <p>The University Basketball Club stepped off the court and into the community by organizing and actively participating in a <span class="highlight">community clean-up and awareness drive</span> in the areas surrounding the campus — demonstrating that true teamwork and leadership extend far beyond the basketball court.</p>
+
+                <p>Captain <span class="highlight">Aashutosh</span>, standout defender <span class="highlight">Prunk</span>, and the entire squad joined forces with fellow students, local volunteers, and faculty members to collect litter, sort recyclables, clear pathways, and beautify public spaces near the university. Equipped with gloves, bags, and high spirits, the team worked tirelessly for several hours, turning neglected spots into cleaner, safer environments for everyone.</p>
+
+                <p>Alongside the physical clean-up, players engaged with passersby to spread awareness about environmental responsibility — sharing simple tips on waste reduction, proper disposal, recycling, and the importance of keeping shared spaces clean. The initiative sparked meaningful conversations and inspired many onlookers to join in or pledge to adopt greener habits.</p>
+
+                <p>This effort perfectly reflects the club’s broader commitment to being responsible role models — showing that discipline, unity, and care for others are values the team lives every day, not just during games. By giving back to the community that supports them, the players strengthened their bond with the university and the wider neighborhood.</p>
+
+                <p>The club extends sincere thanks to all participants, local authorities who supported the drive, and everyone who cheered the team on or contributed supplies. Moments like these remind us that small collective actions can create lasting positive change.</p>
+
+                <p>Photos from the clean-up, before-and-after shots, player testimonials, and highlights of the day are now available on the club’s social media channels, university sports portal, and official WhatsApp groups. Stay tuned for more community initiatives, volunteer opportunities, and ways to get involved — because representing our university means showing up for more than just the scoreboard.</p>
+
+                <p>One team. One community. One cleaner tomorrow.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Club Hosts Charity Sports Event</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Skills Workshop for Students</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Player Achievement Recognized</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

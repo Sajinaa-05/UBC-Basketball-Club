@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/workshop.png" alt="team-captain"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Basketball Skills Workshop for Students</h1>
+
+            <div class="description">
+                <p>The University Basketball Club proudly hosted an engaging and hands-on <span class="highlight">Basketball Skills Workshop</span> open to all university students, successfully bringing together beginners and enthusiasts to build foundational basketball skills and ignite a passion for the sport.</p>
+
+                <p>Led by Captain <span class="highlight">Aashutosh</span>, standout defender <span class="highlight">Prunk</span>, other senior players, and experienced coaches, the session focused on core techniques essential for any player: proper dribbling mechanics (stationary and moving), accurate chest and bounce passing, shooting form (from layups to jump shots), basic footwork, defensive stance, and simple game concepts like spacing and screening.</p>
+
+                <p>The workshop was designed to be inclusive and beginner-friendly — no prior experience was required. Participants were grouped into small stations for personalized coaching, allowing everyone to receive direct feedback and encouragement. The energy was high, with lots of laughter, friendly competition, and cheers as students nailed their first clean jump shots or executed smooth crossover dribbles.</p>
+
+                <p>Beyond technical skills, the event emphasized the bigger picture: the value of regular physical activity, teamwork, discipline, resilience, and the joy of playing sports. The club aimed to inspire more students to join recreational games, try out for the team in the future, or simply incorporate basketball into their daily routine for better health and stress relief.</p>
+
+                <p>Feedback from attendees was overwhelmingly positive — many expressed gratitude for the patient guidance from club members and coaches, and several said they now feel confident enough to join pickup games or continue practicing on their own. The workshop also strengthened the bond between the competitive team and the wider university community.</p>
+
+                <p>Photos, short video clips of the drills, and participant testimonials are now available on the club’s social media channels, university sports portal, and official WhatsApp groups. If you missed this one, stay tuned — the club plans to host more community sessions, clinics, and open courts throughout the semester!</p>
+
+                <p>Thank you to everyone who participated and supported the event. Let’s keep growing the love for basketball across campus — one dribble, one pass, one shot at a time.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Player Achievement Recognized</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>University Basketball Club Secures Convincing Win</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Hard-Fought Battle Ends in Narrow Defeat</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

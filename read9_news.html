@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/charity.png" alt="training"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Basketball Club Hosts Charity Sports Event</h1>
+
+            <div class="description">
+                <p>The University Basketball Club successfully organized a vibrant <span class="highlight">charity sports event</span>, uniting students, faculty, alumni, and local community members in a day filled with basketball, fun, and generosity — all in support of meaningful social causes.</p>
+
+                <p>The event featured a mix of exciting activities: friendly 3x3 tournaments, skills challenges, free-throw contests, and exhibition matches involving club players, faculty teams, and guest participants. Captain <span class="highlight">Aashutosh</span> and standout defender <span class="highlight">Prunk</span> led interactive sessions, sharing tips, signing autographs, and motivating everyone to get involved on the court.</p>
+
+                <p>Beyond the games, the day emphasized the powerful role of sports in building community, promoting teamwork, encouraging physical activity, and driving positive change. Entry fees, donations, raffle ticket sales, and on-site fundraising stalls helped raise funds that will directly support <span class="highlight">community development initiatives</span> — including youth sports programs in underprivileged areas, educational supplies for local schools, and health & wellness outreach in the region.</p>
+
+                <p>The atmosphere was electric — filled with cheers, music, laughter, and a shared sense of purpose. Participants praised the club for creating an inclusive, joyful space where everyone could contribute to a greater good while enjoying the sport they love.</p>
+
+                <p>The University Basketball Club extends heartfelt thanks to every volunteer, sponsor, donor, and attendee who made the event a success. Your generosity turned a day of basketball into lasting impact for the community.</p>
+
+                <p>Full event highlights, photos, videos of the best moments, fundraising total updates, and thank-you messages are now live on the club’s social media channels, university sports portal, and official WhatsApp groups. Stay connected for future community events, charity drives, and ways to keep giving back through sports.</p>
+
+                <p>Sports unite us. Giving back strengthens us. Thank you for being part of something bigger — on and off the court.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Skills Workshop for Students</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Player Achievement Recognized</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>University Basketball Club Secures Convincing Win</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

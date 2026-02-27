@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/coach1.png" alt="event2"></div>
+
+        <div class="news-content">
+            <div class="category">Highlights</div>
+            <div class="date">February 10, 2026</div>
+
+            <h1 class="headline">Season Best Moments</h1>
+
+            <div class="description">
+                <p>Get ready to relive the most thrilling and unforgettable moments of the University Basketball Club’s current season! The club is hosting a special <span class="highlight">Season Best Moments screening</span> at the main auditorium — a high-energy celebration of everything that has made this season so exciting so far.</p>
+
+                <p>From jaw-dropping dunks that shook the rim, to game-changing blocks that sparked roars from the crowd, to heart-stopping buzzer-beaters that left everyone speechless — this video compilation captures the raw emotion, skill, hustle, and team spirit that define our squad. You’ll see Captain <span class="highlight">Aashutosh</span> orchestrating clutch plays, <span class="highlight">Prunk</span> locking down opponents with highlight-reel defensive stops, and the entire team celebrating big wins together.</p>
+
+                <p>Whether you were in the stands cheering, watching from afar, or part of the action on the court — this is your chance to experience (or re-experience) the season’s biggest highs in one electrifying session. Expect slow-motion replays, crowd reactions, player interviews snippets, and behind-the-scenes energy that bring every moment back to life.</p>
+
+                <p>The screening is open to all students, faculty, alumni, and supporters — come early to grab the best seats and bring your friends! It’s more than just highlights; it’s a reminder of the pride, passion, and unbreakable bond that makes our university basketball program special.</p>
+
+                <p><strong>Event Details:</strong><br>
+                • Date: February 10, 2026<br>
+                • Time: 6:30 PM onwards (screening starts at 7:00 PM)<br>
+                • Venue: Main Auditorium, University Campus<br>
+                • Entry: Free (first-come, first-served seating)<br>
+                • Bonus: Light refreshments and post-screening Q&A with players and coaches</p>
+
+                <p>A short teaser trailer is already live — check it out now on the club’s social media channels! Full event photos, clips, and fan reactions will follow after the screening. Stay tuned via the university sports portal and official WhatsApp groups for any last-minute updates.</p>
+
+                <p>Don’t miss this — relive the magic, feel the energy, and get hyped for what’s still to come this season. One team. One unforgettable journey.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Alumni Meet & Greet</h4>
+                    <span>Feb 5, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Players Lead Community Clean-Up Drive</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Club Hosts Charity Sports Event</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/hard.png" alt="training"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Hard-Fought Battle Ends in Narrow Defeat</h1>
+
+            <div class="description">
+                <p>The University Basketball Club went toe-to-toe with a formidable opponent in an intense, high-stakes inter-college match that had fans gripping their seats until the very last second. In the end, a narrow defeat was the result — but the performance was anything but a loss in spirit or growth.</p>
+
+                <p>Both teams traded leads throughout, showcasing elite-level skill, physicality, and composure. Our squad matched the opposition blow for blow with tenacious defense, sharp perimeter shooting, and relentless hustle on the boards. Captain <span class="highlight">Aashutosh</span> orchestrated the offense with poise, while <span class="highlight">Prunk</span> continued his defensive masterclass, racking up steals, blocks, and deflections that kept the game within reach deep into the fourth quarter.</p>
+
+                <p>The contest featured multiple momentum swings, clutch plays, and dramatic sequences — including a late comeback attempt that brought the score to within a single possession in the final minute. Despite a tough final call and a missed opportunity at the buzzer, the team displayed remarkable resilience, never backing down, and maintaining excellent sportsmanship throughout.</p>
+
+                <p>Head coach and staff were proud of the fight shown, highlighting how the squad executed the game plan, stayed disciplined under pressure, and gained invaluable experience against top-tier competition. Lessons learned in close games like this — managing late-clock situations, converting free throws, and finishing possessions — will directly fuel improvement as the season progresses toward the Inter-College Championship.</p>
+
+                <p>The University Basketball Club thanks every supporter who cheered, watched, and believed in the team through every minute of this thriller. Your energy matters — even in defeat, it lifts the players and reminds them they represent something bigger.</p>
+
+                <p>Full game highlights, key moments, player reflections, and stats are now available on the club’s social media channels, university sports portal, and official WhatsApp groups. The focus now turns forward: rest, review, refine, and come back stronger for the next challenge.</p>
+
+                <p>A loss like this isn’t the end — it’s fuel. Let’s keep building. One team. One fight.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>University Basketball Club Secures Convincing Win</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Player Achievement Recognized</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Intensive Training Camp Underway</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

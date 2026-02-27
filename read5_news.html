@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/performance.png" alt="team-captain"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">University Basketball Club Secures Convincing Win</h1>
+
+            <div class="description">
+                <p>The University Basketball Club put on a dominant display in their latest inter-college match, securing a decisive and convincing victory powered by suffocating defense, sharp ball movement, and flawless teamwork.</p>
+
+                <p>From tip-off, the team set the tone with aggressive perimeter pressure and interior presence that disrupted the opponents’ rhythm early. Our players forced numerous turnovers, converted them into fast-break points, and consistently limited second-chance opportunities while maintaining high energy throughout all four quarters.</p>
+
+                <p>Offensively, the squad showcased excellent ball-sharing and well-executed plays — crisp passes, smart cuts, timely screens, and confident shooting from multiple players. Captain <span class="highlight">Aashutosh</span> led by example with strong leadership and key contributions, while standout defensive work from <span class="highlight">Prunk</span> (fresh off his “Best Defensive Player” award) anchored the backcourt and frustrated the opposition all game long.</p>
+
+                <p>This win is a direct result of the hard work put in during the recent intensive training camp — improved stamina, refined strategies, better chemistry, and a clear focus on executing under pressure. The coaching staff praised the squad’s discipline, focus, and ability to stay locked in from start to finish.</p>
+
+                <p>The entire university community is buzzing with pride! This performance sends a strong message as we build momentum toward the Inter-College Basketball Championship and the rest of the season.</p>
+
+                <p>Come out and support the team at the next home game — your energy makes a huge difference. Full match highlights, player reactions, stats, and photos are now live on the club’s social media channels, university sports portal, and official WhatsApp groups. Stay tuned for more action!</p>
+
+                <p>One team. One goal. Let’s keep winning!</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>New Team Captain Announced</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Intensive Training Camp Underway</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Player Achievement Recognized</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

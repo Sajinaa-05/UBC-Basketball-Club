@@ -1,0 +1,792 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+    <title>UBC-Sport Organization</title>
+    <link rel="stylesheet" href="eg.css">
+    <link rel="stylesheet" href="/css_/team_style.css">
+
+    <script src="/script_file/home.js"></script>
+    <script src="/script_file/ab.js"></script>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo"><img src="assets/UBC-logo.png"></div>
+        <div class="center-nav">
+            <nav class="nav-bar">
+                <ul id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="about.html" class="active-underline-about">About <i class="fa fa-chevron-down"
+                                aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="#">Our History</a></li>
+                            <li><a href="#">Mission & Vision</a></li>
+                            <li><a href="#">Leadership</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="ubc_cup.html" class="active-underline-ubc">UBC Cup <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Current Season</a></li>
+                            <li><a href="#">Sechedule</a></li>
+                            <li><a href="#">Highlights</a></li>
+                            <li><a href="#">Past Winners</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="news.html" class="active-underline-news">News <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Featured Story</a></li>
+                            <li><a href="#">Team News</a></li>
+                            <li><a href="#">Clun Annoucement</a></li>
+                            <li><a href="#">More</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="teams.html" class="active-underline-teams">Teams <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">womwn's Team</a></li>
+                            <li><a href="#">Men's Team</a></li>
+                            <li><a href="#">Coach</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="players.html" class="active-underline-players">Players <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="#">Players Directory</a></li>
+                            <li><a href="#">Top Scorers</a></li>
+                            <li><a href="#">Awards</a></li>
+                            <li><a href="#">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="new_news_page.html" class="active-underline-schedule">Schedule <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="#">Key Dates</a></li>
+                            <li><a href="#">League pass schedule</a></li>
+                            <li><a href="#">Watch</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="watch.html" class="active-underline-watch">Watch <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">UBC TV</a></li>
+                            <li><a href="#">Featured</a></li>
+                            <li><a href="#">UBC CUP</a></li>
+                            <li><a href="#">Highlights</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="join_club.html">Join Club</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="right-nav">
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+
+            
+            <div class="ubc-reward-hub">
+                <div class="hub-main">
+                    <i class="fas fa-coins hub-icon-primary"></i>
+                    <span class="hub-points-val">0</span>
+                    <i class="fa fa-chevron-down hub-arrow"></i>
+                </div>
+                <div class="hub-dropdown">
+                    <a href="hoops_game.html" class="hub-item">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Play Hoops Game</span>
+                    </a>
+                    <a href="store.html" class="hub-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Redeem points</span>
+                    </a>
+                </div>
+            </div>
+            <button class="nav-league"><a href="new_news_page.html">League Pass</a></button>
+            <a href="store.html" class="active-underline-store">Store</a>
+            <a><i class="fa fa-bars" aria-hidden="true"></i></a>
+            <a href="sign_in.html">Sign in</a>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            // Optional: toggle hamburger icon to X
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Optional: close menu when clicking a link (good UX)
+        document.querySelectorAll('#nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+            });
+        });
+    </script>
+    <!-- <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Detect if current page is the homepage
+        const path = window.location.pathname.split('/').pop() || 'index.html';
+        const isHome = ['index.html', '', '/'].includes(path);
+
+        if (isHome) {
+            // Find the Home link and add 'active' class
+            const homeLink = document.querySelector('.nav-bar a[href="index.html"]');
+            if (homeLink) {
+                homeLink.classList.add('active');
+            }
+        }
+    });
+</script> -->
+
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <!-- Left Div - Image Slider (65%) -->
+            <div class="hero-left">
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <img src="/assets/four.jpg" alt="Basketball action 1">
+                        </div>
+                        <div class="slide">
+                            <img src="/assets/three.jpg" alt="Basketball action 2">
+                        </div>
+                        <div class="slide">
+                            <img src="/assets/two.jpg" alt="Basketball action 3">
+                        </div>
+                        <div class="slide">
+                            <img src="/assets/court2.jpg" alt="Basketball action 4">
+                        </div>
+                        <div class="slide">
+                            <img src="/assets/four.jpg" alt="Basketball action 5">
+                        </div>
+                        <div class="slide">
+                            <img src="/assets/six.jpg" alt="Basketball action 6">
+                        </div>
+                    </div>
+
+                    <!-- Pagination Dots -->
+                    <div class="pagination">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                        <span class="dot" data-slide="4"></span>
+                        <span class="dot" data-slide="5"></span>
+                    </div>
+                </div>
+
+                <!-- Text Overlay -->
+                <div class="hero-content">
+                    <h1 class="hero-title" style="color: rgb(213, 215, 229);">UNIVERSITY BASKETBALL CLUB</h1>
+                    <h2 class="hero-subtitle" style="color: rgb(222, 133, 24);">WHERE CHAMPIONS ARE MADE</h2>
+                    <a href="#" class="cta-button">WATCH LIVE<span> </span> <span class="live-dot"></span></a>
+                    <p class="tagline" style="color: aliceblue;">DRIBBLE • SHOOT • SCORE • REPEAT</p>
+                </div>
+            </div>
+
+            <!-- Right Div (35%) - Split Top & Bottom -->
+            <div class="hero-right">
+                <!-- Top Section: UBC CUP 2025 -->
+                <div class="right-card top-card">
+                    <div class="card-content">
+                        <h3 class="section-title">UBC CUP 2025</h3>
+                        <p class="section-text" style="color: rgb(220, 225, 228);font-weight: 700">
+                            The University Basketball Club is the premier destination for aspiring athletes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bottom Section: Highlights -->
+                <div class="right-card bottom-card">
+                    <div class="card-content">
+                        <h3 class="section-title">Highlights</h3>
+                        <p class="section-text small" style="color: rgb(220, 225, 228);;">
+                            3× National Champions • 150+ Wins Last Season •
+                            20 Pro Players Drafted • Record Attendance 5K+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><br>
+    <section class="latest-news">
+        <div class="left-news">
+            <div class="left-img-news"><img src="/assets/img11.png"></div>
+            <div class="text-left-news"><a href="news.html">UBC Basketball Club Wins Against City Hawks in Thrilling
+                    Match</a>
+                <pre>The University Basketball Club (UBC) delivered an outstanding performance to secure a decisive 
+victory against City Hawks in a highly competitive match. With strong teamwork, disciplined
+defense, and impressive scoring, UBC continues to demonstrate its dominance this season.
+
+🕒 March 2025 | Match Report</pre>
+            </div>
+        </div>
+        <div></div>
+        <div class="right-news">
+            <div class="f-news">
+                <div class="news-img" style="background-image: url(/assets/img9.jpg);"></div>
+                <div class="news-text">
+                    <a href="read11_news.html" id="link-line">
+                        <p>UBC Defects City Hawaks in Season Opener</p>
+                    </a>
+
+                    <pre>UBC Basketball Club delivered a strong performance in their 
+opening match, securing a convincing win against City Hawks.
+The team showcased excellent
+teamwork, fast breaks, and solid defense throughout the game.
+
+
+🕒 2 days ago | Match Report</pre>
+                </div>
+            </div>
+            <div class="s-news">
+                <div class="news-img" style="background-image: url(/assets/img88.png);"></div>
+                <div class="news-text">
+                    <a href="read12_news.html" id="link-line">
+                        <p>UBC Women’s Team Wins Against Valley Stars</p>
+                    </a>
+                    <pre>The UBC Women’s Basketball Team dominated the court with a 
+confident win over Valley Stars, reflecting the
+team’s dedication and consistent training efforts.
+
+
+🕒 6 days ago | Women’s League</pre>
+                </div>
+            </div>
+            <div class="t-news">
+                <div class="news-img" style="background-image: url(/assets/winners1.png);"></div>
+                <div class="news-text">
+                    <a href="read13_news.html" id="link-line">
+                        <p>UBC Clinches Victory Over Metro Lions</p>
+                    </a>
+                    <pre>In a thrilling encounter, UBC emerged victorious against Metro 
+Lions, maintaining their winning streak in the current season.
+The match kept fans on edge until the final quarter.
+
+
+🕒 4 days ago | Game Highlights</pre>
+                </div>
+            </div>
+        </div>
+    </section><br>
+    <hr style="border: 1px solid orange;width:96%;margin-left:2%;">
+
+    <!--Team - Our Legends-->
+    <section id="legends" class="team-section">
+        <div class="legends-container">
+            <div class="section-header">
+                <h2>Legends <span>(Honoring Our Legends)</span></h2>
+                <p class="achievement">Made History, Inspiring Generations</p>
+                <p class="intro-text">These players have made history, inspiring generations through their
+                    achievements and dedication to the university’s basketball legacy.</p>
+            </div>
+
+            <!-- Position Filters -->
+            <div class="position-filters">
+                <button class="filter-btn active" data-team="legends" data-pos="all">All</button>
+                <button class="filter-btn" data-team="legends" data-pos="Point Guard">PG</button>
+                <button class="filter-btn" data-team="legends" data-pos="Shooting Guard">SG</button>
+                <button class="filter-btn" data-team="legends" data-pos="Small Forward">SF</button>
+                <button class="filter-btn" data-team="legends" data-pos="Power Forward">PF</button>
+                <button class="filter-btn" data-team="legends" data-pos="Center">C</button>
+            </div>
+
+            <div class="team-grid" id="legends-roster">
+                <!-- players will show up here -->
+            </div>
+        </div>
+    </section>
+
+    <script src="/script_file/team_profile.js"></script>
+
+
+
+
+    <h3 class="t-news" id="click-events"
+        style="height:40px;margin-top:2%;font-size:1.5rem;margin-left:40%;width:50%;letter-spacing: 2px;">UPCOMMING
+        EVENTS</h3>
+    <section class="t-whole">
+        <div class="t-one">
+            <div class="t-upper"><img src="/assets/news1.png" alt="event1"></div>
+            <div class="t-lower">
+                <button class="f-btn" style="background-color: orange;color:black;">Upcoming</button>
+                <p>February 5, 2026</p>
+                <h3>Alumni Meet & Greet</h3>
+                <pre>Join us for an evening of networking and 
+stories with distinguished alumni. A great 
+opportunity to connect and learn.</pre>
+                <button class="f-btn"><a href="news.html">Event Details</a></button>
+            </div>
+        </div>
+        <div class="t-two">
+            <div class="t-upper"><img src="/assets/coach1.png" alt="event2"></div>
+            <div class="t-lower">
+                <button class="f-btn" style="background-color: orange;color:black;">Highlights</button>
+                <p>February 10, 2026</p>
+                <h3>Season Best Moments</h3>
+                <pre>Relive the most electrifying dunks, blocks, 
+and buzzer-beaters from the current season. 
+Screening at the main auditorium.</pre>
+                <button class="f-btn"><a href="news.html">Watch Trailer</a></button>
+            </div>
+        </div>
+        <div class="t-three">
+            <div class="t-upper"><img src="/assets/training.png" alt="event3"></div>
+            <div class="t-lower">
+                <button class="f-btn" style="background-color: orange;color:black;">Announcement</button>
+                <p>February 15, 2026</p>
+                <h3>Summer Camp Registration</h3>
+                <pre>Registration for the annual summer basketball 
+camp opens soon. Open to all students 
+looking to improve their game.</pre>
+                <button class="f-btn"><a href="news.html">Register Now</a></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-sectionII">
+        <div class="heading"><img src="/assets/vedio.png">
+            <pre>Friday's best UBC highlights</pre>
+        </div>
+        <div class="vedios">
+            <div class="vedio-a"><video controls muted playsinline preload="metadata" poster="/assets/winners1.png">
+                    <source src="/assets/vedio1.mp4" type="video/mp4">your browser does not support the vedio tag.
+                </video>
+            </div>
+            <div class="vedio-a"><video controls muted playsinline preload="metadata" poster="/assets/winners.png"
+                    type="video/mp4">
+                    <source src="/assets/video2.mp4">your browser does not support the vedio tag
+                </video></div>
+            <div class="vedio-a"> <video controls muted playsinline preload="metadata" poster="/assets/ten.png"
+                    type="video/mp4">
+                    <source src="/assets/video3.mp4">your browser does not support the vedio tag
+                </video> </div>
+            <div class="vedio-a"><video controls muted playsinline preload="metadata" poster="/assets/img11.png"
+                    type="video/mp4">
+                    <source src="/assets/video4.mp4">your browser does not support the vedio tag
+                </video></div>
+            <div class="vedio-a"><video controls muted playsinline preload="metadata" poster="/assets/five.jpg"
+                    type="video/mp4">
+                    <source src="/assets/video5.mp4">your browser does not support the vedio tag
+                </video></div>
+        </div>
+        <div class="vedio-heading">
+            <div class="line">Final match from UBC Cup</div>
+            <div class="line">Season’s best plays and action</div>
+            <div class="line">Top plays-clutch performances</div>
+            <div class="line">Women’s team strength</div>
+            <div class="line">Championship from UBC Cup</div>
+        </div>
+    </section>
+
+    <section class="game-schedule">
+
+        <h2 id="schedule-a"><a href="schedule.html"
+                style="text-decoration: none;font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size:2.05rem;">UBC
+                Games Schedule</a></h2>
+
+        <div class="games-carousel-wrapper">
+            <button class="nav-arrow-btn nav-arrow-left" onclick="scrollGames(-1)">&lt;</button>
+
+            <div class="games-carousel-track" id="gamesTrack">
+
+                <!-- Game Card 1 -->
+                <div class="game-schedule-card">
+                    <div class="card-header-info">
+                        <span>SUN, 6:15 AM GMT+5:45</span>
+                        <span>FDSS</span>
+                    </div>
+                    <div class="matchup-container">
+                        <div class="team-left">
+                            <div class="team-logo-placeholder"><img src="/assets/UBC-logo.png"
+                                    style="width: 100%; height: 100%; object-fit: cover;border-radius:50%;"></div>
+                            <span class="team-abbreviation">ATL</span>
+                            <div class="team-score-display">9</div>
+                        </div>
+                        <div class="team-record">20-15</div>
+                        <div class="team-right">
+                            <div class="team-logo-placeholder"> <img src="/assets/logo2.jpg"
+                                    style="width: 100%;border-radius:50%;"> </div>
+                            <span class="team-abbreviation">TOR</span>
+                        </div>
+                    </div>
+                    <div class="betting-odds-line">ATL -3.5 • O/U 236.5</div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-schedule-card">
+                    <div class="card-header-info">
+                        <span>SUN, 6:45 AM GMT+5:45</span>
+                        <span>FDSS</span>
+                    </div>
+                    <div class="matchup-container">
+                        <div class="team-left">
+                            <div class="team-logo-placeholder"><img src="/assets/logo3.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">CHA</span>
+                            <div class="team-score-display">11-23</div>
+                        </div>
+                        <div class="team-record">17-17</div>
+                        <div class="team-right">
+                            <div class="team-logo-placeholder"><img src="/assets/logo4.jpg"
+                                    style="width: 100%;border-radius:50%; height: 90%;"></div>
+                            <span class="team-abbreviation">CHI</span>
+                        </div>
+                    </div>
+                    <div class="betting-odds-line">CHA +2.5 • O/U 238.5</div>
+                </div>
+
+                <!-- Add more cards similarly -->
+                <!-- Game Card 3 -->
+                <div class="game-schedule-card">
+                    <div class="card-header-info">
+                        <span>SUN, 6:45 AM GMT+5:45</span>
+                        <span>FDSS</span>
+                    </div>
+                    <div class="matchup-container">
+                        <div class="team-left">
+                            <div class="team-logo-placeholder"><img src="/assets/logo5.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">POR</span>
+                            <div class="team-score-display">15-20</div>
+                        </div>
+                        <div class="team-record">25-9</div>
+                        <div class="team-right">
+                            <div class="team-logo-placeholder"><img src="/assets/logo6.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">SA</span>
+                        </div>
+                    </div>
+                    <div class="betting-odds-line">POR +8.5 • O/U 236.5</div>
+                </div>
+
+
+                <div class="game-schedule-card">
+                    <div class="card-header-info">
+                        <span>FINAL</span>
+                        <span></span>
+                    </div>
+                    <div class="matchup-container">
+                        <div class="team-left">
+                            <div class="team-logo-placeholder"><img src="/assets/logo2.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">SA</span>
+                            <div class="team-score-display">123</div>
+                        </div>
+                        <div class="team-right">
+                            <div class="team-logo-placeholder"><img src="/assets/UBC-logo.png"
+                                    style="width: 100%;border-radius:50%; height:100%;"></div>
+                            <span class="team-abbreviation">IND</span>
+                            <div class="team-score-display">113</div>
+                        </div>
+                    </div>
+                    <div class="betting-odds-line">BKN</div>
+                </div>
+
+                <!-- Final Game Card -->
+                <div class="game-schedule-card">
+                    <div class="card-header-info">
+                        <span>FINAL</span>
+                        <span></span>
+                    </div>
+                    <div class="matchup-container">
+                        <div class="team-left">
+                            <div class="team-logo-placeholder"><img src="/assets/logo7.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">SA</span>
+                            <div class="team-score-display">123</div>
+                        </div>
+                        <div class="team-right">
+                            <div class="team-logo-placeholder"><img src="/assets/logo8.jpg"
+                                    style="width: 100%;border-radius:50%;"></div>
+                            <span class="team-abbreviation">IND</span>
+                            <div class="team-score-display">113</div>
+                        </div>
+                    </div>
+                    <div class="betting-odds-line">BKN</div>
+                </div>
+
+            </div>
+
+            <button class="nav-arrow-btn nav-arrow-right" onclick="scrollGames(1)">&gt;</button>
+        </div>
+
+        <script>//UBC Game Schedule CUrsoral Effect
+            const track = document.getElementById('gamesTrack');
+
+            function scrollGames(direction) {
+                const scrollDistance = 330; // card width (~310) + gap (16) + padding
+                track.scrollBy({ left: direction * scrollDistance, behavior: 'smooth' });
+            }
+        </script>
+
+    </section>
+
+    <p class="faces">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the faces of
+        UBC Basketball</p>
+    <div class="right-sectionII">
+        <div class="container">
+            <div class="card">
+                <img src="/assets/img5.jpg" alt="">
+                <span>01</span>
+            </div>
+            <div class="card">
+                <img src="/assets/img11.png" alt="">
+                <span>02</span>
+            </div>
+            <div class="card">
+                <img src="/assets/img9.jpg" alt="">
+                <span>03</span>
+            </div>
+            <div class="card">
+                <img src="/assets/img2.png" alt="">
+                <span>04</span>
+            </div>
+            <div class="card">
+                <img src="/assets/img8.png" alt="">
+                <span>05</span>
+            </div>
+            <div class="card">
+                <img src="/assets/seven.jpg" alt="">
+                <span>06</span>
+            </div>
+        </div>
+
+        <!--btns-->
+        <div class="btns">
+            <button class="prev"><i class="uil uil-arrow-left"></i></button>
+            <button class="next"><i class="uil uil-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script>//The Faces of UBC 3D Effect
+        const cards = document.querySelectorAll('.card');
+        const prevBtn = document.querySelector('.prev');
+        const nextBtn = document.querySelector('.next');
+
+        let currentIndex = 2; // Start with card 3 (index 2) in the center
+
+        function updateCarousel() {
+            cards.forEach((card, index) => {
+                let diff = index - currentIndex;
+
+                if (diff === 0) {
+                    // Center card
+                    card.style.transform = 'translate(-50%, -50%) scale(1) rotateY(0deg)';
+                    card.style.zIndex = 10;
+                    card.style.filter = 'brightness(100%)';
+                    card.style.opacity = '1';
+                } else if (diff > 0) {
+                    // Cards to the right
+                    card.style.transform = `translate(-50%, -50%) translateX(${160 * diff}px) scale(${1 - 0.2 * diff}) rotateY(-1deg)`;
+                    card.style.zIndex = 10 - diff;
+                    card.style.filter = 'brightness(70%)';
+                    card.style.opacity = diff > 2 ? 0 : 1;
+                } else if (diff < 0) {
+                    // Cards to the left
+                    let absDiff = Math.abs(diff);
+                    card.style.transform = `translate(-50%, -50%) translateX(${-160 * absDiff}px) scale(${1 - 0.2 * absDiff}) rotateY(1deg)`;
+                    card.style.zIndex = 10 - absDiff;
+                    card.style.filter = 'brightness(70%)';
+                    card.style.opacity = absDiff > 2 ? 0 : 1;
+                }
+            });
+        }
+
+        // Initial setup
+        updateCarousel();
+
+        // Navigation
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < cards.length - 1) {
+                currentIndex++;
+                updateCarousel();
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateCarousel();
+            }
+        });
+    </script>
+
+
+
+
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+<footer>
+    <section class="footer-section">
+        <div class="first-row">
+            <p>UNIVERSITY BASKETBALL CLUB</p><br>
+            <pre>
+The University Basketball Club (UBC) 
+is a premier collegiate basketball
+program dedicated to excellence,teamwork,
+and personal growth.Founded over a decade
+ago, we've grown into one of the most 
+
+competitive and respected clubs on campus,
+fostering talent and passion for the game.</pre>
+        </div>
+        <div class="second-row">
+            <p>QUICK LINKS</p><br>
+            <pre>Our Teams
+
+UBC Cup
+
+Latest News
+
+Schedule
+
+Watch Live
+
+Join Us
+
+Contact
+</pre>
+        </div>
+        <div class="third-row">
+            <p>CONTACT INFO</p><br>
+            <pre>University Basketball Club,
+New York,
+USA
+
+Email: <span style="color: blue;">info@ubcbasketball.com</span>
+Phone: +122 1234567890
+Location: University Collage 
+New York, USA</pre>
+        </div>
+
+        <div class="fourth-row">
+            <p>FOLLOW US</p><br>
+            <pre>Stay connected with UBC on social
+media for the latest updates and 
+behind the scenes content.</pre>
+        </div>
+
+        <div class="fifth-row">
+            <pre>Customer Support</pre>
+            <span style="color: blue;">customersupport@gmail.com</span>
+
+        </div>
+    </section><br>
+    <hr style="margin-left: 4%; margin-right:3%;">
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" title="Scroll to Top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <div class="last-column-footer">© 2026 University Basketball Club. All Rights Reserved <br>
+        <p>Privacy Policy | USA | Privacy Statement |
+            Colorado Consumer | Privacy Statement|
+            California Consumer Privacy Statement
+            Terms of Use
+
+            Cookie Policy
+            Accessibility and Captions
+            Customer Support
+            Manage Preferences
+            If you are having difficulty accessing any content on this website, please visit our Accessibility page.
+        </p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/nba" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/nba/" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://snapchat.com/add/yourclub" target="_blank" aria-label="Snapchat">
+                <i class="fab fa-snapchat-ghost"></i>
+            </a>
+            <a href="https://x.com/yourclub" target="_blank" aria-label="X (Twitter)">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+            <a href="https://www.youtube.com/results?search_query=NBA" target="_blank" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- <script>
+    const scrollBtn = document.querySelector('.scroll-to-top');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            scrollBtn.style.display = 'flex';
+        } else {
+            scrollBtn.style.display = 'none';
+        }
+    });
+
+    scrollBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script> -->
+
+</html>

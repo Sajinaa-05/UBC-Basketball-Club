@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/training.png" alt="event3"></div>
+
+        <div class="news-content">
+            <div class="category">Announcement</div>
+            <div class="date">February 15, 2026</div>
+
+            <h1 class="headline">Summer Camp Registration</h1>
+
+            <div class="description">
+                <p>Get ready for an action-packed summer! Registration for the University Basketball Club’s annual <span class="highlight">Summer Basketball Camp</span> opens soon — an incredible opportunity for students of all skill levels to elevate their game, build confidence, and make lasting memories on the court.</p>
+
+                <p>This year’s camp promises intensive yet fun training sessions led by our experienced coaches, Captain <span class="highlight">Aashutosh</span>, standout defender <span class="highlight">Prunk</span>, and other current team members. Participants will work on essential skills including dribbling, shooting, passing, footwork, defense, team plays, and game IQ — all while enjoying a supportive, high-energy environment that emphasizes growth, teamwork, and sportsmanship.</p>
+
+                <p>The camp is open to all university students (and select high-school participants — check details upon registration), whether you're a beginner looking to learn the basics, an intermediate player aiming to refine techniques, or an advanced athlete preparing for competitive seasons. Daily structure includes skill drills, scrimmages, strength & conditioning, video analysis, guest speaker sessions, and plenty of competitive fun.</p>
+
+                <p>Highlights include:<br>
+                • Personalized coaching and small-group drills<br>
+                • Daily 3x3 and 5x5 games<br>
+                • Leadership & mental toughness workshops<br>
+                • Team-building activities and prizes<br>
+                • Official University Basketball Club camp jersey & certificate</p>
+
+                <p><strong>Key Information:</strong><br>
+                • Duration: 5 days (exact dates to be confirmed soon)<br>
+                • Location: University Sports Complex Courts<br>
+                • Age/Skill Level: Open to all (beginner to advanced)<br>
+                • Registration Opens: February 20, 2026 (limited spots — first-come, first-served)<br>
+                • Cost: Affordable student-friendly rates (scholarships available for those in need — apply during registration)</p>
+
+                <p>Stay ahead of the rush! Follow the club’s social media channels, university sports portal, and official WhatsApp groups for the exact registration link, full schedule, pricing, and any early-bird perks. Spots fill up fast every year — don’t miss your chance to train with the team that’s making waves this season.</p>
+
+                <p>Summer isn’t just for rest — it’s for getting better. Register soon and take your game to the next level. We can’t wait to see you on the court!</p>
+
+                <p>One camp. One summer. Endless improvement.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Season Best Moments</h4>
+                    <span>Feb 10, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Alumni Meet & Greet</h4>
+                    <span>Feb 5, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Skills Workshop for Students</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

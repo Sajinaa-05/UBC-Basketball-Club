@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/image9.png"></div>
+
+        <div class="news-content">
+            <div class="category">Breaking News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Upcoming Inter-College Basketball Match</h1>
+
+            <div class="description">
+                <p>The most anticipated sporting event of the semester is almost here — our University Basketball Club
+                    is gearing up for the <span class="highlight">Inter-College Basketball Championship</span>, where we
+                    will face strong rival institutions in what promises to be an electrifying display of skill,
+                    teamwork, and passion.</p>
+
+                <p>Over the past few weeks, the team has been training with exceptional dedication — early morning
+                    drills, late-night strategy sessions, strength & conditioning workouts, and intense scrimmages have
+                    pushed every player to elevate their game. Coaches report high morale, growing chemistry, and a deep
+                    sense of purpose among the squad.</p>
+
+                <p>This match is more than just a game — it is a powerful opportunity to showcase our university’s <span
+                        class="highlight">competitive spirit</span>, sportsmanship, and unbreakable pride. Every basket,
+                    every defensive stop, every fast break will carry the name and colors of our institution.</p>
+
+                <p>We warmly invite all students, faculty members, alumni, and supporters to come out in large numbers,
+                    wear the university colors, bring your energy, and make the arena roar with pride and encouragement.
+                    Your presence and support mean everything to the players.</p>
+
+                <p>Official details including exact date, time, venue, and ticketing (if applicable) will be
+                    communicated very soon through all club social media channels, the university sports portal, and
+                    official WhatsApp groups. Stay tuned!</p>
+
+                <p>Let’s show the region what our university is made of — on and off the court.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>New Training Facility Opens</h4>
+                    <span>Jan 25, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Coach Interview</h4>
+                    <span>Jan 24, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Season Finals Prep</h4>
+                    <span>Jan 26, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

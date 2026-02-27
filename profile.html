@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | University Basketball Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css_/team_style.css">
+</head>
+
+<body>
+
+    <nav class="sticky-nav">
+        <div class="container">
+            <a href="index.html" class="nav-back">← Back to Teams</a>
+        </div>
+    </nav>
+
+    <main class="profile-container">
+        <div class="container">
+            <div class="profile-wrapper" id="profile-content">
+                <!-- this is where the player info goes -->
+                <div class="loading">Loading Profile...</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- footer at the bottom -->
+    <section class="footer-section">
+        <div class="first-row">
+            <p>UNIVERSITY BASKETBALL CLUB</p><br>
+            <pre>
+The University Basketball Club (UBC) 
+is a premier collegiate basketball
+program dedicated to excellence,teamwork,
+and personal growth.Founded over a decade
+ago, we've grown into one of the most 
+
+competitive and respected clubs on campus,
+fostering talent and passion for the game.</pre>
+        </div>
+        <div class="second-row">
+            <p>QUICK LINKS</p><br>
+            <pre>Our Teams
+
+UBC Cup
+
+Latest News
+
+Schedule
+
+Watch Live
+
+Join Us
+
+Contact
+</pre>
+        </div>
+        <div class="third-row">
+            <p>CONTACT INFO</p><br>
+            <pre>University Basketball Club,
+New York,
+USA
+
+Email: <span style="color: blue;">info@ubcbasketball.com</span>
+Phone: +122 1234567890
+Location: University Collage 
+New York, USA</pre>
+        </div>
+
+        <div class="fourth-row">
+            <p>FOLLOW US</p><br>
+            <pre>Stay connected with UBC on social
+media for the latest updates and 
+behind the scenes content.</pre>
+            <div class="map-text">MAP</div>
+        </div>
+
+        <div class="fifth-row">
+            <pre>Customer Support</pre>
+            <span style="color: blue;">customersupport@gmail.com</span>
+            <br>
+            <button>Contact Us</button>
+        </div>
+    </section><br>
+    <hr style="margin-left: 4%; margin-right:3%;">
+
+    <div class="last-column-footer">© 2026 University Basketball Club. All Rights Reserved <br>
+        <p>Privacy Policy | USA | Privacy Statement |
+            Colorado Consumer | Privacy Statement|
+            California Consumer Privacy Statement
+            Terms of Use
+
+            Cookie Policy
+            Accessibility and Captions
+            Customer Support
+            Manage Preferences
+            If you are having difficulty accessing any content on this website, please visit our Accessibility page.
+        </p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/nba" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/nba/" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://snapchat.com/add/yourclub" target="_blank" aria-label="Snapchat">
+                <i class="fab fa-snapchat-ghost"></i>
+            </a>
+            <a href="https://x.com/yourclub" target="_blank" aria-label="X (Twitter)">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+            <a href="https://www.youtube.com/results?search_query=NBA" target="_blank" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+    </div>
+    </footer>
+
+    <!-- Floating buttons are now handled globally by chatbot.js -->
+    <script src="/script_file/team_profile.js"></script>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

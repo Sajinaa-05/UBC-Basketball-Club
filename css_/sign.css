@@ -1,0 +1,738 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-primary: #102e4f;
+    --bg-secondary: #000000;
+    --accent-orange: #ff5e00;
+    --accent-hover: #ff8c00;
+    --text-white: #ffffff;
+    --text-muted: #cccccc;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --form-bg: #ffffff;
+    --font-main: 'Outfit', sans-serif;
+    --nav-height: 78px;
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-main);
+}
+
+body {
+    background-color: var(--bg-primary);
+    background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: var(--text-white);
+    overflow-x: hidden;
+    position: relative;
+    padding-top: var(--nav-height);
+}
+
+/* --- Navigation --- */
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #102e4f;
+    padding: 0 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    font-size: 1rem;
+    height: var(--nav-height);
+    width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+ 
+.nav.nav-hidden {
+    transform: translateY(-100%);
+}
+
+
+/*logo*/
+
+.logo-f img {
+    height: 70px;
+    /* Adjust logo size */
+    width: 65px;
+}
+
+/* Center Navigation Links */
+.center-nav {
+    flex: 1;
+    margin: 0 30px;
+    margin-left: 5%;
+}
+
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-bar ul li {
+    position: relative;
+}
+
+.nav-bar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    padding: 10px 0;
+    transition: color 0.3s;
+}
+
+.nav-bar ul li a:hover {
+    color: #00d4ff;
+}
+
+/* Dropdown Menu */
+.has-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #002145;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.has-dropdown:hover .dropdown {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown li a {
+    padding: 12px 20px;
+    display: block;
+    color: white;
+}
+
+.dropdown li a:hover {
+    background-color: #003366;
+}
+
+/* Right Navigation */
+.right-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.right-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.right-nav a:hover {
+    color: #00d4ff;
+}
+
+.nav-league {
+    background-color: orange;
+    color: #002145;
+    border: none;
+    padding: 6px 20px;
+    border-radius: 30px;
+    font-size: 1.01rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-league:hover {
+    background-color: #2054e3;
+}
+
+.nav-league a {
+    color: black;
+}
+
+.nav-bar a.active-underline {
+    text-decoration: underline;
+    /* Underline for active item */
+    text-underline-offset: 4px;
+    /* Space below text for clean look */
+    text-decoration-thickness: 2px;
+    /* Thicker, professional underline */
+    color: #ffcc00;
+}
+
+
+/* Hamburger Icon - Hidden by default */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+}
+
+
+.nav-bar a.active {
+    position: relative;
+}
+
+.nav-bar a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    /* adjust based on your nav padding/margin */
+    height: 3px;
+    background-color: orange;
+    /* change to your desired underline color */
+}
+
+
+
+/* ====================== RESPONSIVE DESIGN ====================== */
+
+/* ==================== RESPONSIVE PART ==================== */
+@media screen and (max-width: 1024px) {
+
+    /* ← adjust breakpoint as you like (992px, 1024px, 1200px) */
+    .nav {
+        padding: 12px 5vw;
+        flex-wrap: wrap;
+        /* allow wrapping if needed */
+    }
+
+    .logo-f img {
+        height: 50px;
+    }
+
+    .center-nav {
+        display: none;
+        /* hide normal menu */
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Show hamburger */
+    .hamburger {
+        display: block;
+        order: 3;
+        /* put it after logo but before sign-in if needed */
+    }
+
+    /* When menu is open */
+    .center-nav.active {
+        display: block;
+        background: #002145;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px 5vw;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-bar ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .nav-bar ul li {
+        width: 100%;
+    }
+
+    .nav-bar ul li a {
+        display: block;
+        padding: 14px 0;
+        font-size: 1.1rem;
+    }
+
+    /* Dropdowns in mobile - always visible or toggle */
+    .dropdown {
+        position: static;
+        /* no absolute positioning */
+        display: none;
+        background: #003366;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .has-dropdown.active .dropdown,
+    .has-dropdown:hover .dropdown {
+        /* still allow hover on desktop, click on mobile */
+        display: block;
+    }
+
+    .dropdown li a {
+        padding: 12px 30px;
+        /* indent sub-items */
+    }
+
+    /* Right side items */
+    .right-nav {
+        gap: 16px;
+    }
+
+    .nav-league {
+        padding: 8px 16px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Extra small screens */
+@media screen and (max-width: 576px) {
+    .nav {
+        padding: 10px 4vw;
+    }
+
+    .right-nav a:not(.nav-league) {
+        font-size: 1rem;
+    }
+
+    .nav-league {
+        padding: 6px 14px;
+    }
+}
+
+
+/* --- Main Container --- */
+.main-container {
+    flex: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-style: italic;
+    color: var(--text-white);
+}
+
+.page-header span {
+    color: var(--accent-orange);
+}
+
+.page-header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nav a.active {
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-underline-offset: 10px;
+    margin-top: 1%;
+}
+
+
+/* --- Split Layout Forms --- */
+.split-layout {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.form-section {
+    flex: 1;
+    background: var(--form-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft);
+    color: #333;
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-width: 350px;
+}
+
+.form-section:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.form-section h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: var(--bg-primary);
+    text-transform: uppercase;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-orange);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.h2-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form Groups */
+.form-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 12px 10px 10px 5px;
+    display: block;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+    font-size: 1rem;
+    color: #333;
+    transition: border-color 0.3s;
+}
+
+.input-container input:focus {
+    outline: none;
+    border-bottom-color: var(--accent-orange);
+}
+
+.input-container label {
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    font-size: 1rem;
+    color: #999;
+    pointer-events: none;
+    transition: 0.2s ease all;
+}
+
+.input-container input:focus~label,
+.input-container input:not(:placeholder-shown)~label {
+    top: -20px;
+    font-size: 0.85rem;
+    color: var(--accent-orange);
+    font-weight: 600;
+}
+
+.input-icon {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #999;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.actions a {
+    color: var(--accent-orange);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.actions a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn-auth {
+    width: 100%;
+    padding: 15px;
+    background: var(--bg-primary);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-auth:hover {
+    background: var(--accent-orange);
+    transform: translateY(-2px);
+}
+
+/* Back Link */
+.back-link {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.back-link a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.back-link a:hover {
+    color: var(--accent-orange);
+}
+
+pre a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Footer (Copied & Adjusted) */
+footer {
+    background-color: black;
+    padding-top: 20px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 2%;
+    background-color: black;
+    align-items: flex-start;
+}
+
+.footer-section p {
+    color: orange;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 5px;
+}
+
+.footer-section pre {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+.fifth-row button {
+    color: black;
+    padding: 8px 20px;
+    font-family: "Poppins";
+    font-weight: 600;
+    background-color: orange;
+    font-size: 0.9rem;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+}
+
+.fifth-row pre {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-family: "Poppins";
+    color: orange;
+    font-size: 0.8rem;
+    margin-left: 1%;
+    margin-top: 5px;
+}
+
+.last-column-footer p {
+    letter-spacing: 1px;
+    font-size: 0.65em;
+    font-family: "Poppins";
+    color: #888;
+    margin-top: 5px;
+    line-height: 1.4;
+    max-width: 60%;
+}
+
+.last-column-footer {
+    color: white;
+    background-color: black;
+    font-family: "Poppins";
+    margin-left: 4%;
+    padding: 10px 0 20px 0;
+    position: relative;
+    font-size: 0.75rem;
+}
+
+.last-column-footer pre {
+    margin-left: 80%;
+    font-size: 1em;
+    letter-spacing: 2px;
+    position: absolute;
+    bottom: 20px;
+    right: 4%;
+}
+
+.social-icons {
+    position: absolute;
+    bottom: 20px;
+    top: auto;
+    right: 4%;
+    font-size: 1.2em;
+    display: flex;
+}
+
+.social-icons a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #cccccc;
+    transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .nav {
+        padding: 12px 5vw;
+        flex-wrap: wrap;
+    }
+
+    .center-nav {
+        display: none;
+    }
+
+    .logo-f img {
+        height: 50px;
+    }
+
+    .split-layout {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .form-section {
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 900px) {
+    .footer-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .social-icons {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .last-column-footer p {
+        max-width: 100%;
+    }
+}
+
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    display: none;
+    width: 40px;
+    /* Smaller button */
+    height: 40px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.scroll-to-top:hover {
+    background-color: #002145;
+    transform: translateY(-3px);
+}
+
+.scroll-to-top svg {
+    display: block;
+    margin: auto;
+    width: 20px;
+    height: 20px;
+}
+
+/* Footer Map Styles */
+.sixth-row {
+    margin-top: 10px;
+}
+.sixth-row p {
+    color: orange !important;
+    text-transform: uppercase !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+    margin-bottom: 5px !important;
+}
+.sixth-row iframe {
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+.sixth-row iframe:hover {
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    .sixth-row iframe {
+        width: 100%;
+        height: 200px;
+    }
+}

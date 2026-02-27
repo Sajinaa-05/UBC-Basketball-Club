@@ -1,0 +1,899 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Watch UBC Basketball - UBC TV, featured videos, UBC Cup footage and top highlights all in one place.">
+    <title>Watch | University Basketball Club</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="css_/watch_style.css">
+    
+<link rel="icon" type="image/png" href="assets/UBC-logo.png">
+
+
+<link rel="stylesheet" href="/css_/responsive.css">
+</head>
+<body>
+
+    <!-- =================== NAV =================== -->
+    <div class="nav">
+        <div class="logo"><a href="index.html"><img src="assets/UBC-logo.png" alt="UBC Logo"></a></div>
+        <div class="center-nav">
+            <nav class="nav-bar">
+                <ul id="nav-links">
+                    <li><a href="index.html" class="">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="about.html" class="active-underline-about">About <i class="fa fa-chevron-down"
+                                aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="history.html">Our History</a></li>
+                            <li><a href="mission.html">Mission & Vision</a></li>
+                            <li><a href="leadership.html">Leadership</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="ubc_cup.html" class="active-underline-ubc">UBC Cup <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="ubc_cup.html#current-season">Current Season</a></li>
+                            <li><a href="ubc_cup.html#cup-schedule">Schedule</a></li>
+                            <li><a href="ubc_cup.html#highlights">Highlights</a></li>
+                            <li><a href="ubc_cup.html#past-winners">Past Winners</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="news.html" class="active-underline-news">News <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="news.html">Home</a></li>
+                            <li><a href="news.html#featured">Featured Story</a></li>
+                            <li><a href="news.html#team-news">Team News</a></li>
+                            <li><a href="news.html#match-report">Club Announcement</a></li>
+                            <li><a href="news.html#upcoming-events">Upcoming Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="teams.html" class="active-underline-teams">Teams <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="teams.html">Teams Home</a></li>
+                            <li><a href="teams.html#women">Women's Team</a></li>
+                            <li><a href="teams.html#men">Men's Team</a></li>
+                            <li><a href="teams.html#coaches">Coach</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="players.html" class="active-underline-players">Players <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="players.html">Players Directory</a></li>
+                            <li><a href="players.html#season-leaders">Top Scorers</a></li>
+                            <li><a href="players.html#awards">Awards</a></li>
+                            <li><a href="teams.html">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="schedule.html" class="active-underline-schedule">Schedule <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="schedule.html#key-dates">Key Dates</a></li>
+                            <li><a href="schedule.html#league-pass">League Pass Schedule</a></li>
+                            <li><a href="watch.html">Watch</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="watch.html" class="active-underline-watch active">Watch <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="watch.html#ubc-tv">UBC TV</a></li>
+                            <li><a href="watch.html#featured">Featured</a></li>
+                            <li><a href="watch.html#cup-action">UBC CUP" id="cup-action</a></li>
+                            <li><a href="watch.html#watch-highlights">Highlights</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="join_club.html" class="">Join Club</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="right-nav">
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+
+            
+            <div class="ubc-reward-hub">
+                <div class="hub-main">
+                    <i class="fas fa-coins hub-icon-primary"></i>
+                    <span class="hub-points-val">0</span>
+                    <i class="fa fa-chevron-down hub-arrow"></i>
+                </div>
+                <div class="hub-dropdown">
+                    <a href="hoops_game.html" class="hub-item">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Play Hoops Game</span>
+                    </a>
+                    <a href="store.html" class="hub-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Redeem points</span>
+                    </a>
+                </div>
+            </div>
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+            
+            
+            <button class="nav-league"><a href="league.html">League Pass</a></button>
+            <a href="store.html" class="store-link">Store</a>
+            <a href="sign_in.html" class="signin-link">Sign in</a>
+            
+</div>
+    </div>
+
+    <!-- =================== HERO =================== -->
+    <section class="watch-hero" id="ubc-tv">
+        <div class="watch-hero-video-bg">
+            <video autoplay muted loop playsinline preload="metadata">
+                <source src="/assets/baskett.mp4" type="video/mp4">
+                <source src="/assets/basketball.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="watch-hero-overlay"></div>
+        <div class="watch-hero-content">
+            <div class="live-badge">
+                <div class="live-pulse"></div>
+                LIVE NOW · UBC TV
+            </div>
+            <h1>
+                <span class="accent">UBC</span><br>
+                <span class="accent-orange">Television</span>
+            </h1>
+            <p>Your #1 destination for live UBC basketball. Watch games, highlights, cup action and featured content —
+                all in one place.</p>
+            <div class="watch-hero-actions">
+                <button class="btn-watch-now"
+                    onclick="document.getElementById('main-player').scrollIntoView({behavior:'smooth'})">
+                    <i class="fas fa-play"></i> Watch Live
+                </button>
+                <a href="league.html" class="btn-view-schedule">
+                    <i class="fas fa-bolt"></i> Get League Pass
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== UBC TV PLAYER =================== -->
+    <section class="section-wrapper" style="background:#060d16;">
+        <div class="section-header">
+            <span class="section-label">UBC TV</span>
+            <h2>Now Playing</h2>
+            <p>Live game and latest content stream from UBC Basketball.</p>
+        </div>
+
+        <div class="tv-hero-player" id="main-player">
+            <video autoplay muted loop playsinline controls preload="metadata">
+                <source src="/assets/vedio1.mp4" type="video/mp4">
+            </video>
+            <div class="now-playing-bar">
+                <div class="now-playing-info">
+                    <div class="np-label"><span
+                            style="width:8px;height:8px;background:#e53935;border-radius:50%;display:inline-block;animation:pulse 1.2s infinite;"></span>
+                        LIVE</div>
+                    <h3>UBC Eagles vs City Hawks — Live Quarter 3</h3>
+                    <p>UBC Home Arena, New York · Feb 24, 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Queue -->
+        <div class="tv-queue">
+            <div class="queue-item active" onclick="switchVideo(this, '/assets/vedio1.mp4')">
+                <div class="queue-thumb">
+                    <img src="/assets/match.png" alt="Game 1">
+                    <span class="duration-tag">🔴 LIVE</span>
+                </div>
+                <div class="queue-info">
+                    <h5>Eagles vs City Hawks</h5>
+                    <p>Men's Division · Q3</p>
+                </div>
+            </div>
+            <div class="queue-item" onclick="switchVideo(this, '/assets/video2.mp4')">
+                <div class="queue-thumb">
+                    <video preload="metadata" muted>
+                        <source src="/assets/video2.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-tag">1:47</span>
+                </div>
+                <div class="queue-info">
+                    <h5>Season's Best Plays</h5>
+                    <p>Highlight Reel · 2026</p>
+                </div>
+            </div>
+            <div class="queue-item" onclick="switchVideo(this, '/assets/video3.mp4')">
+                <div class="queue-thumb">
+                    <video preload="metadata" muted>
+                        <source src="/assets/video3.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-tag">3:05</span>
+                </div>
+                <div class="queue-info">
+                    <h5>Thunder's Dominant Win</h5>
+                    <p>Women's Cup Highlights</p>
+                </div>
+            </div>
+            <div class="queue-item" onclick="switchVideo(this, '/assets/video5.mp4')">
+                <div class="queue-thumb">
+                    <img src="/assets/battle1.png" alt="Game 4">
+                    <span class="duration-tag">2:30</span>
+                </div>
+                <div class="queue-info">
+                    <h5>Quarter-Final Recap</h5>
+                    <p>Metro vs Valley · Feb 14</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== FEATURED =================== -->
+    <section class="section-wrapper mid-dark" id="featured">
+        <div class="section-header">
+            <span class="section-label">Editor's Picks</span>
+            <h2>Featured Content</h2>
+            <p>Curated videos selected by the UBC editorial team — the best stories, performances and moments.</p>
+        </div>
+
+        <div class="featured-hero">
+            <!-- Main Featured -->
+            <div class="featured-main">
+                <video autoplay muted loop playsinline preload="metadata">
+                    <source src="/assets/basketball.mp4" type="video/mp4">
+                    <source src="/assets/vedio1.mp4" type="video/mp4">
+                </video>
+                <div class="featured-main-overlay">
+                    <span class="featured-tag">🔥 Editor's Pick</span>
+                    <h2>UBC Eagles: Road to the Championship 2025</h2>
+                    <p>The full documentary following one of the most dominant seasons in UBC Cup history.</p>
+                </div>
+            </div>
+
+            <!-- Side Cards -->
+            <div class="featured-side">
+                <div class="featured-side-card">
+                    <div class="side-card-img">
+                        <img src="/assets/coach1.png" alt="Coach Interview">
+                    </div>
+                    <div class="side-card-info">
+                        <span class="card-tag">Exclusive</span>
+                        <h4>Head Coach Interview — Season Review</h4>
+                        <p>Feb 20, 2026 · 12 min</p>
+                    </div>
+                </div>
+                <div class="featured-side-card">
+                    <div class="side-card-img">
+                        <img src="/assets/award.png" alt="MVP Award">
+                    </div>
+                    <div class="side-card-info">
+                        <span class="card-tag">Awards</span>
+                        <h4>MVP Award Ceremony — Best Player Revealed</h4>
+                        <p>Feb 24, 2026 · 8 min</p>
+                    </div>
+                </div>
+                <div class="featured-side-card">
+                    <div class="side-card-img">
+                        <img src="/assets/training.png" alt="Training Camp">
+                    </div>
+                    <div class="side-card-info">
+                        <span class="card-tag">Behind the Scenes</span>
+                        <h4>Inside UBC's Intensive Training Camp</h4>
+                        <p>Feb 10, 2026 · 15 min</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Featured -->
+        <div class="featured-more-grid">
+            <div class="featured-thumb-card">
+                <div class="thumb-media">
+                    <img src="/assets/battle.png" alt="Semi-Final">
+                    <div class="thumb-play-btn"><i class="fas fa-play"></i></div>
+                    <span class="thumb-duration">4:22</span>
+                </div>
+                <div class="thumb-card-body">
+                    <span class="t-tag">Semi-Final</span>
+                    <h4>Eagles vs Metro Lions — Epic Semi-Final Battle</h4>
+                    <p>Feb 14, 2026 · 29K views</p>
+                </div>
+            </div>
+            <div class="featured-thumb-card">
+                <div class="thumb-media">
+                    <img src="/assets/development.png" alt="Player Profile">
+                    <div class="thumb-play-btn"><i class="fas fa-play"></i></div>
+                    <span class="thumb-duration">6:10</span>
+                </div>
+                <div class="thumb-card-body">
+                    <span class="t-tag">Player Profile</span>
+                    <h4>Rise of a Champion: James Carter's Journey</h4>
+                    <p>Feb 5, 2026 · 41K views</p>
+                </div>
+            </div>
+            <div class="featured-thumb-card">
+                <div class="thumb-media">
+                    <img src="/assets/image11.png" alt="Women's Feature">
+                    <div class="thumb-play-btn"><i class="fas fa-play"></i></div>
+                    <span class="thumb-duration">3:45</span>
+                </div>
+                <div class="thumb-card-body">
+                    <span class="t-tag">Women's Division</span>
+                    <h4>UBC Thunder: The Unstoppable Force of 2026</h4>
+                    <p>Feb 18, 2026 · 22K views</p>
+                </div>
+            </div>
+            <div class="featured-thumb-card">
+                <div class="thumb-media">
+                    <img src="/assets/power.png" alt="Power Plays">
+                    <div class="thumb-play-btn"><i class="fas fa-play"></i></div>
+                    <span class="thumb-duration">2:55</span>
+                </div>
+                <div class="thumb-card-body">
+                    <span class="t-tag">Power Plays</span>
+                    <h4>Top 10 Most Powerful Plays of the Season</h4>
+                    <p>Feb 20, 2026 · 67K views</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== UBC CUP =================== -->
+    <section class="section-wrapper navy-bg" id="watch-cup">
+        <div class="section-header">
+            <span class="section-label">Tournament Coverage</span>
+            <h2>UBC Cup Coverage</h2>
+            <p>Complete video coverage from every round of the UBC Cup — from group stage to the grand final.</p>
+        </div>
+
+        <div class="cup-watch-banner">
+            <div class="cup-watch-text">
+                <span class="cup-label">🏆 UBC Cup 2025</span>
+                <h2>Championship<br>Video Vault</h2>
+                <p>Access every game, every angle and every emotional moment from the 2025 UBC Cup. The full tournament
+                    is archived and available to watch anytime.</p>
+                <div class="cup-info-chips">
+                    <span class="chip"><i class="fas fa-video"></i> 24 Full Games</span>
+                    <span class="chip"><i class="fas fa-clock"></i> 60+ Hours</span>
+                    <span class="chip"><i class="fas fa-star"></i> HD Quality</span>
+                    <span class="chip"><i class="fas fa-infinity"></i> Unlimited Access</span>
+                </div>
+            </div>
+            <div class="cup-preview-grid">
+                <div class="cup-preview-item">
+                    <video autoplay muted loop playsinline preload="metadata">
+                        <source src="/assets/video4.mp4" type="video/mp4">
+                    </video>
+                    <div class="overlay-text">🏆 Grand Final — Full Game</div>
+                    <div class="big-play"><i class="fas fa-volleyball-ball"></i></div>
+                </div>
+                <div class="cup-preview-item">
+                    <img src="/assets/battle1.png" alt="Semi-Final 1">
+                    <div class="overlay-text">Semi-Final 1</div>
+                    <div class="big-play"><i class="fas fa-volleyball-ball"></i></div>
+                </div>
+                <div class="cup-preview-item">
+                    <img src="/assets/five.jpg" alt="Semi-Final 2">
+                    <div class="overlay-text">Semi-Final 2</div>
+                    <div class="big-play"><i class="fas fa-volleyball-ball"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cup round cards -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.2rem;margin-top:2rem;">
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:1.5rem;text-align:center;transition:all 0.3s;"
+                onmouseover="this.style.borderColor='#ff6b35'"
+                onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'">
+                <div style="font-size:2rem;margin-bottom:0.5rem;">📋</div>
+                <h4 style="color:white;font-size:1rem;margin-bottom:0.3rem;">Group Stage</h4>
+                <p style="color:rgba(255,255,255,0.5);font-size:0.82rem;">8 games · All available</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:1.5rem;text-align:center;transition:all 0.3s;"
+                onmouseover="this.style.borderColor='#ff6b35'"
+                onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'">
+                <div style="font-size:2rem;margin-bottom:0.5rem;">⚔️</div>
+                <h4 style="color:white;font-size:1rem;margin-bottom:0.3rem;">Quarter-Finals</h4>
+                <p style="color:rgba(255,255,255,0.5);font-size:0.82rem;">4 games · All available</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:1.5rem;text-align:center;transition:all 0.3s;"
+                onmouseover="this.style.borderColor='#ff6b35'"
+                onmouseout="this.style.borderColor='rgba(255,255,255,0.12)'">
+                <div style="font-size:2rem;margin-bottom:0.5rem;">🔥</div>
+                <h4 style="color:white;font-size:1rem;margin-bottom:0.3rem;">Semi-Finals</h4>
+                <p style="color:rgba(255,255,255,0.5);font-size:0.82rem;">2 games · All available</p>
+            </div>
+            <div style="background:rgba(255,107,53,0.15);border:2px solid rgba(255,107,53,0.5);border-radius:12px;padding:1.5rem;text-align:center;transition:all 0.3s;"
+                onmouseover="this.style.borderColor='#ff6b35'"
+                onmouseout="this.style.borderColor='rgba(255,107,53,0.5)'">
+                <div style="font-size:2rem;margin-bottom:0.5rem;">🏆</div>
+                <h4 style="color:#ff6b35;font-size:1rem;margin-bottom:0.3rem;">Grand Final</h4>
+                <p style="color:rgba(255,255,255,0.5);font-size:0.82rem;">The championship game</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== HIGHLIGHTS =================== -->
+    <section class="section-wrapper very-dark" id="watch-highlights">
+        <div class="section-header">
+            <span class="section-label">Top Plays</span>
+            <h2>Highlights Vault</h2>
+            <p>Every dunk, crossover, block and buzzer-beater — saved forever in the UBC Highlights Vault.</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <button class="filter-chip active" onclick="filterHL('all', this)">All</button>
+            <button class="filter-chip" onclick="filterHL('dunks', this)">Dunks</button>
+            <button class="filter-chip" onclick="filterHL('defense', this)">Defense</button>
+            <button class="filter-chip" onclick="filterHL('buzzer', this)">Buzzer Beaters</button>
+            <button class="filter-chip" onclick="filterHL('women', this)">Women's</button>
+            <button class="filter-chip" onclick="filterHL('cup', this)">Cup Moments</button>
+        </div>
+
+        <!-- Masonry Highlights -->
+        <div class="highlights-masonry" id="hlGrid">
+
+            <div class="hl-card" data-hl="all dunks">
+                <div class="hl-media">
+                    <video autoplay muted loop playsinline preload="metadata">
+                        <source src="/assets/vedio1.mp4" type="video/mp4">
+                    </video>
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:38</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Dunk</span>
+                    <h4>James Carter — Monster Reverse Dunk Over Defender</h4>
+                    <span class="hl-meta">Feb 20, 2026 · Eagles vs City Hawks</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all buzzer cup">
+                <div class="hl-media">
+                    <img src="/assets/match.png" alt="Buzzer Beater">
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:15</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Buzzer Beater</span>
+                    <h4>Half-Court Buzzer Beater — Cup Quarter-Final</h4>
+                    <span class="hl-meta">Feb 14, 2026 · Metro vs Valley</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all defense">
+                <div class="hl-media">
+                    <img src="/assets/battle.png" alt="Block">
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:22</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Defense</span>
+                    <h4>Incredible Sequence of 5 Consecutive Blocks</h4>
+                    <span class="hl-meta">Feb 6, 2026 · Group Stage</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all women">
+                <div class="hl-media">
+                    <video autoplay muted loop playsinline preload="metadata">
+                        <source src="/assets/video3.mp4" type="video/mp4">
+                    </video>
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:45</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Women's</span>
+                    <h4>Sarah Williams — 35-Point Performance Highlights</h4>
+                    <span class="hl-meta">Feb 22, 2026 · Thunder vs Fury</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all dunks cup">
+                <div class="hl-media">
+                    <img src="/assets/win.png" alt="Dunk">
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:29</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Cup · Dunk</span>
+                    <h4>Cup Final — Alley-Oop Slam That Sealed the Game</h4>
+                    <span class="hl-meta">2024 Cup Final · Grand Moment</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all defense women">
+                <div class="hl-media">
+                    <img src="/assets/image11.png" alt="Steal">
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:18</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Defense · Women's</span>
+                    <h4>Behind-the-Back Steal Turned Into Fastbreak Layup</h4>
+                    <span class="hl-meta">Feb 28, 2026 · Thunder Quarterfinal</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all dunks">
+                <div class="hl-media">
+                    <video autoplay muted loop playsinline preload="metadata">
+                        <source src="/assets/video2.mp4" type="video/mp4">
+                    </video>
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">1:12</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Dunks Compilation</span>
+                    <h4>Top 10 Best Dunks of the 2025–26 Season</h4>
+                    <span class="hl-meta">Season Recap · 67K views</span>
+                </div>
+            </div>
+
+            <div class="hl-card" data-hl="all cup buzzer">
+                <div class="hl-media">
+                    <img src="/assets/winners1.png" alt="Winners Moment">
+                    <div class="hl-play-overlay">
+                        <div class="hl-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="hl-duration">0:52</span>
+                </div>
+                <div class="hl-body">
+                    <span class="hl-type">Cup</span>
+                    <h4>Championship Celebration — Trophy Lift &amp; Player Reactions</h4>
+                    <span class="hl-meta">2024 Cup Final · UBC Eagles</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align:center;margin-top:3rem;">
+            <button
+                style="background:transparent;border:2px solid rgba(255,255,255,0.3);color:white;padding:0.9rem 3rem;border-radius:50px;font-size:0.95rem;font-weight:600;cursor:pointer;transition:all 0.3s;"
+                onmouseover="this.style.borderColor='#ff6b35';this.style.color='#ff6b35';"
+                onmouseout="this.style.borderColor='rgba(255,255,255,0.3)';this.style.color='white';">
+                Load More Highlights &nbsp;<i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- =================== FOOTER =================== -->
+    <footer>
+        <section class="footer-section">
+            <div class="first-row">
+                <p>UNIVERSITY BASKETBALL CLUB</p><br>
+                <pre>
+The University Basketball Club (UBC)
+is a premier collegiate basketball
+program dedicated to excellence, teamwork,
+and personal growth. Founded over a decade
+ago, we've grown into one of the most
+competitive and respected clubs on campus.</pre>
+            </div>
+            <div class="second-row">
+                <p>QUICK LINKS</p><br>
+                <div class="footer-links-list">
+                    <a href="teams.html" id="footer-ouick-links">Our Teams</a><br>
+                    <a href="ubc_cup.html" id="footer-ouick-links">UBC Cup</a><br>
+                    <a href="news.html" id="footer-ouick-links">Latest News</a><br>
+                    <a href="schedule.html" id="footer-ouick-links">Schedule</a><br>
+                    <a href="watch.html" id="footer-ouick-links">Watch Live</a><br>
+                    <a href="join_club.html" id="footer-ouick-links">Join Us</a><br>
+                    <a href="sign_in.html" id="footer-ouick-links">Contact</a>
+            
+                </div>
+            </div>
+            </div>
+            <div class="third-row">
+                <p>CONTACT INFO</p><br>
+                <pre>University Basketball Club,
+New York, USA
+
+Email: <span style="color:#4fc3f7;">info@ubcbasketball.com</span>
+Phone: +1 (22) 123-4567
+Location: University College
+New York, USA</pre>
+            </div>
+            <div class="fourth-row">
+                <p>FOLLOW US</p><br>
+                <pre>Stay connected with UBC on social
+media for the latest updates and
+behind the scenes content.</pre>
+            </div>
+            <div class="fifth-row">
+                <pre>Customer Support</pre>
+                <span style="color:#4fc3f7;">customersupport@gmail.com</span>
+            </div>
+        <div class="sixth-row">
+            <p>OUR LOCATION</p><br>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1992.110594301!2d101.69931726058097!3d3.0485646342603407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc362abd08e7d3%3A0x232e1ff54020349a!2sAsia%20Pacific%20University%20of%20Technology%20%26%20Innovation%20(APU)!5e0!3m2!1sen!2smy!4v1740427382023!5m2!1sen!2smy" width="200" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        </section><br>
+        <hr style="margin-left:4%;margin-right:3%;border-color:#1a1a1a;">
+
+        
+
+        <div class="last-column-footer">
+            © 2026 University Basketball Club. All Rights Reserved
+            <p>Privacy Policy | USA | Privacy Statement | Colorado Consumer | Privacy Statement | California Consumer
+                Privacy Statement | Terms of Use | Cookie Policy | Accessibility and Captions | Customer Support |
+                Manage Preferences</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/nba" target="_blank" aria-label="Facebook"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/nba/" target="_blank" aria-label="Instagram"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://snapchat.com" target="_blank" aria-label="Snapchat"><i
+                        class="fab fa-snapchat-ghost"></i></a>
+                <a href="https://x.com" target="_blank" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i
+                        class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll to top
+        const scrollBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            scrollBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+        });
+        scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // Switch video in UBC TV queue
+        function switchVideo(item, src) {
+            document.querySelectorAll('.queue-item').forEach(q => q.classList.remove('active'));
+            item.classList.add('active');
+            const mainVideo = document.querySelector('#main-player video');
+            mainVideo.src = src;
+            mainVideo.load();
+            mainVideo.play();
+        }
+
+        // Highlights filter
+        function filterHL(cat, btn) {
+            document.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.hl-card').forEach(card => {
+                const cats = card.getAttribute('data-hl') || '';
+                if (cat === 'all' || cats.includes(cat)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Nav hide on scroll
+        let lastY = 0;
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.nav');
+            const curr = window.scrollY;
+            if (curr > lastY && curr > 100) nav.classList.add('nav-hidden');
+            else nav.classList.remove('nav-hidden');
+            lastY = curr;
+        });
+    </script>
+
+    <script src="script_file/chatbot.js"></script>
+
+<script>
+(function() {
+    // Hamburger toggle
+    var hambBtn = document.getElementById('hamburger-btn');
+    var centerNav = document.querySelector('.center-nav');
+    if (hambBtn && centerNav) {
+        hambBtn.addEventListener('click', function () {
+            centerNav.classList.toggle('active');
+            var icon = hambBtn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+        // Close when any link is clicked
+        centerNav.querySelectorAll('a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                centerNav.classList.remove('active');
+                var icon = hambBtn.querySelector('i');
+                if (icon) {
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                }
+            });
+        });
+    }
+
+    // Dropdown toggle on tap (mobile)
+    document.querySelectorAll('.has-dropdown').forEach(function(item) {
+        var link = item.querySelector(':scope > a');
+        if (link) {
+            link.addEventListener('click', function(e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    item.classList.toggle('open');
+                }
+            });
+        }
+    });
+})();
+</script>
+
+
+<script>
+/* ── UBC Mobile Nav ── */
+(function () {
+    function initMobileNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var nav = document.querySelector('.center-nav');
+        if (!btn || !nav) return;
+
+        btn.addEventListener('click', function () {
+            nav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) { icon.classList.toggle('fa-bars'); icon.classList.toggle('fa-times'); }
+        });
+
+        nav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    nav.classList.remove('active');
+                    var icon = btn.querySelector('i');
+                    if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                }
+            });
+        });
+
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var link = item.querySelector(':scope > a');
+            if (!link) return;
+            link.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    // Close siblings
+                    document.querySelectorAll('.has-dropdown.open').forEach(function (other) {
+                        if (other !== item) other.classList.remove('open');
+                    });
+                    item.classList.toggle('open');
+                }
+            });
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMobileNav);
+    } else {
+        initMobileNav();
+    }
+})();
+</script>
+
+<script>
+/* UBC-NAV-MOBILE-v3 - DO NOT DUPLICATE */
+(function () {
+    function initNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var centerNav = document.querySelector('.center-nav');
+        if (!btn || !centerNav) return;
+
+        // Toggle full nav open/close
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            centerNav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+
+        // Close nav when a non-dropdown link is clicked
+        centerNav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    // Only close if it is NOT a dropdown trigger
+                    var parentLi = a.parentElement;
+                    var isDropdownTrigger = parentLi && parentLi.classList.contains('has-dropdown');
+                    if (!isDropdownTrigger) {
+                        centerNav.classList.remove('active');
+                        var icon = btn.querySelector('i');
+                        if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                    }
+                }
+            });
+        });
+
+        // Dropdown tap-to-open (uses .active class - matches existing CSS)
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var trigger = item.querySelector(':scope > a');
+            if (!trigger) return;
+            trigger.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = item.classList.contains('active');
+                    // Close all open dropdowns first
+                    document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                        o.classList.remove('active');
+                    });
+                    // Toggle clicked one
+                    if (!isOpen) {
+                        item.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Close nav when clicking outside
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('.nav')) {
+                centerNav.classList.remove('active');
+                document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                    o.classList.remove('active');
+                });
+                var icon = btn.querySelector('i');
+                if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+            }
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initNav);
+    } else {
+        initNav();
+    }
+})();
+</script>
+<button class="scroll-to-top" id="scrollTopBtn" title="Scroll to Top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 15l-6-6-6 6"></path>
+            </svg>
+        </button>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

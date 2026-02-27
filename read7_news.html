@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/win.png" alt="celebration"></div>
+
+        <div class="news-content">
+            <div class="category">Latest News</div>
+            <div class="date">January 22, 2026</div>
+
+            <h1 class="headline">Player Achievement Recognized</h1>
+
+            <div class="description">
+                <p>The University Basketball Club is proud to celebrate <span class="highlight">Prunk</span>, who has been named <span class="highlight">“Best Defensive Player”</span> of the recent Inter-College Basketball Tournament — a richly deserved honor for one of the most consistent and impactful defenders in the competition.</p>
+
+                <p>Prunk’s award-winning performance was built on elite-level defensive fundamentals: lightning-quick lateral movement, smart help-side rotations, timely shot contests, and an uncanny ability to generate turnovers without fouling. He consistently shut down top scorers, disrupted passing lanes, and anchored the team’s defensive identity, often forcing opponents into uncomfortable shots and rushed decisions.</p>
+
+                <p>This recognition is the culmination of relentless effort — countless hours spent on defensive footwork drills, studying opponent tendencies, and prioritizing team success over personal stats. Prunk’s commitment has not only elevated his own game but has also raised the standard for every player in the squad, showing that lockdown defense wins championships.</p>
+
+                <p>Captain <span class="highlight">Aashutosh</span> and the entire team have publicly commended Prunk’s leadership by example, while the coaching staff highlighted how his presence makes everyone around him better. Individual accolades like this shine a light on the collective discipline, work ethic, and unity the University Basketball Club has cultivated all season long.</p>
+
+                <p>The club remains committed to recognizing and nurturing talent in every role — because excellence isn’t just about points on the scoreboard; it’s about heart, hustle, and doing the little things right. Prunk’s award is proof that dedication pays off.</p>
+
+                <p>Join us in celebrating this milestone! Share your congratulations, catch the award ceremony highlights, and follow along for more player spotlights, game recaps, and season updates on the club’s social media channels, university sports portal, and official WhatsApp groups.</p>
+
+                <p>Here’s to Prunk — a defensive force and an inspiration to us all. Keep locking it down!</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>University Basketball Club Secures Convincing Win</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Hard-Fought Battle Ends in Narrow Defeat</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Intensive Training Camp Underway</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>

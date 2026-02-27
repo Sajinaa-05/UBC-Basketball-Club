@@ -1,0 +1,354 @@
+/* ═══════════════════════════════════════════════
+   UNIFIED NAV & LOGO (Stability Fixes)
+═══════════════════════════════════════════════ */
+html {
+    scrollbar-gutter: stable !important;
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 85px !important;
+}
+
+[id] {
+    scroll-margin-top: 85px !important;
+}
+
+/* ── Prevent ALL horizontal overflow site-wide ── */
+html,
+body {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+}
+
+img,
+video,
+iframe,
+table {
+    max-width: 100%;
+}
+
+/* 
+   THE STICKY NAV BASE 
+   Standard Flexbox layout for stability across all pages.
+*/
+.nav {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 0 60px !important;
+    /* Increased padding from screen edges */
+
+    background-color: rgba(16, 46, 79, 0.8) !important;
+    backdrop-filter: blur(15px) !important;
+    -webkit-backdrop-filter: blur(15px) !important;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 2000 !important;
+    height: 85px !important;
+    width: 100% !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-sizing: border-box !important;
+}
+
+/* Logo "Icon" placement */
+.logo {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    height: 100% !important;
+    position: relative !important;
+    margin-left: 0 !important;
+    /* Managed by nav padding */
+}
+
+
+.logo img {
+    height: 80px !important;
+    /* Reduced from 100px */
+    width: auto !important;
+    max-width: 110px !important;
+    /* Reduced from 150px */
+    display: block !important;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3)) !important;
+    object-fit: contain !important;
+
+    /* Hanging effect without breaking the flex container */
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-45%) !important;
+}
+
+
+.logo a {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    transition: transform 0.3s ease !important;
+}
+
+.logo a:hover {
+    transform: scale(1.05) !important;
+}
+
+/* Center Navigation Links */
+.center-nav {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin-left: 100px !important;
+    /* Increased space to clear the logo shield */
+    margin-right: auto !important;
+    /* PUSHES RIGHT-NAV TO THE EDGE */
+}
+
+
+/* Fix dropdown arrows alignment */
+.nav-bar ul li a {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    white-space: nowrap !important;
+}
+
+
+
+.right-nav {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 25px !important;
+    margin-right: 0 !important;
+    margin-left: 50px !important;
+    /* Managed spacing from Join Club */
+    white-space: nowrap !important;
+}
+
+
+/* --- Unified Reward Hub --- */
+.ubc-reward-hub {
+    position: relative !important;
+    cursor: pointer !important;
+    background: rgba(16, 46, 79, 0.8) !important;
+    padding: 6px 15px !important;
+    border-radius: 50px !important;
+    border: 1px solid rgba(255, 183, 0, 0.4) !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    margin-right: 5px !important;
+    height: 38px !important;
+}
+
+.ubc-reward-hub:hover {
+    background: rgba(255, 107, 53, 0.2) !important;
+    border-color: #ff6b35 !important;
+    transform: translateY(-2px) !important;
+}
+
+.hub-main {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.hub-icon-primary {
+    color: #ffb700 !important;
+    font-size: 1.1rem !important;
+}
+
+.hub-points-val {
+    color: #ffb700 !important;
+    font-weight: 800 !important;
+    font-size: 1.1rem !important;
+    min-width: 15px !important;
+    text-align: center !important;
+}
+
+.hub-arrow {
+    font-size: 0.7rem !important;
+    opacity: 0.6 !important;
+    transition: transform 0.3s !important;
+}
+
+.ubc-reward-hub:hover .hub-arrow {
+    transform: rotate(180deg) !important;
+    opacity: 1 !important;
+}
+
+.hub-dropdown {
+    position: absolute !important;
+    top: calc(100% + 10px) !important;
+    right: 0 !important;
+    background: #002145 !important;
+    min-width: 200px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(15px) !important;
+    transition: all 0.3s ease !important;
+    z-index: 9999 !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 8px 0 !important;
+}
+
+.ubc-reward-hub:hover .hub-dropdown {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+.hub-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    padding: 12px 20px !important;
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+    transition: all 0.2s !important;
+    font-size: 0.95rem !important;
+}
+
+.hub-item i {
+    width: 20px !important;
+    text-align: center !important;
+}
+
+.hub-item:hover {
+    background: rgba(255, 107, 53, 0.15) !important;
+    color: #ff6b35 !important;
+    padding-left: 25px !important;
+}
+
+.hub-item:not(:last-child) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+
+
+/* Hamburger Button placement */
+.hamburger-btn {
+    display: none !important;
+    /* Hidden on desktop */
+}
+
+/* Glassmorphism for Dropdowns (Desktop) */
+.dropdown {
+    background-color: rgba(0, 33, 69, 0.9) !important;
+    backdrop-filter: blur(15px) !important;
+    -webkit-backdrop-filter: blur(15px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+}
+
+/* =============================================
+   RESTORED GLOBAL LAYOUT RESETS
+   ============================================= */
+/* Push content down to avoid being located under the fixed navigation bar */
+/* Push content down ONLY for internal pages to avoid being located under fixed nav */
+.cup-hero,
+.news {
+    height: 100vh !important;
+    /* Full page fill as requested */
+    min-height: 500px !important;
+    margin-bottom: 0 !important;
+    padding-top: 110px !important;
+    margin-top: 0 !important;
+    background-position: top center !important;
+    background-size: cover !important;
+    background-origin: border-box !important;
+}
+
+.about-us,
+.about-hero,
+.history-hero,
+.history-section,
+.mission-hero,
+.vision-mission,
+.mv-combined-quote,
+.leadership-hero,
+.leadership-alt,
+.schedule-hero,
+.watch-hero,
+.players-hero,
+.teams-hero,
+.auth-container,
+.main-container,
+.container,
+.store-main {
+    padding-top: 110px !important;
+    margin-top: 0 !important;
+    background-position: top center !important;
+    background-size: cover !important;
+    background-origin: border-box !important;
+}
+
+/* For secondary bars that are also sticky/fixed (like on teams page) */
+#team-nav {
+    top: 85px !important;
+    /* Sit exactly below main nav */
+}
+
+.section-wrapper {
+    padding-top: 80px !important;
+}
+
+/* =============================================
+   GLASSMORPHISM FOOTER
+   ============================================= */
+footer {
+    background-color: rgba(0, 0, 0, 0.88) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    position: relative !important;
+    z-index: 100 !important;
+    width: 100% !important;
+}
+
+/* =============================================
+   MOBILE RESPONSIVENESS (RESTORED)
+   ============================================= */
+@media screen and (max-width: 1024px) {
+    .nav {
+        padding: 0 20px !important;
+    }
+
+    .center-nav {
+        display: none !important;
+        /* Hide links on mobile */
+    }
+
+    .hamburger-btn {
+        display: flex !important;
+        /* Show on mobile */
+        align-items: center !important;
+        justify-content: center !important;
+        background: transparent !important;
+        border: none !important;
+        color: white !important;
+        font-size: 1.5rem !important;
+        cursor: pointer !important;
+    }
+
+    .logo {
+        flex: 0 0 120px !important;
+    }
+
+    .logo img {
+        height: 70px !important;
+        transform: translateY(-50%) !important;
+        top: 50% !important;
+    }
+}

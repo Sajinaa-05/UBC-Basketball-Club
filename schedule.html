@@ -1,0 +1,834 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="UBC Schedule - Key dates, league pass schedule and watch options for University Basketball Club games.">
+    <title>Schedule | University Basketball Club</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="css_/schedule_style.css">
+    
+<link rel="icon" type="image/png" href="assets/UBC-logo.png">
+
+
+<link rel="stylesheet" href="/css_/responsive.css">
+</head>
+<body>
+
+    <!-- =================== NAV =================== -->
+    <div class="nav">
+        <div class="logo"><a href="index.html"><img src="assets/UBC-logo.png" alt="UBC Logo"></a></div>
+        <div class="center-nav">
+            <nav class="nav-bar">
+                <ul id="nav-links">
+                    <li><a href="index.html" class="">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="about.html" class="active-underline-about">About <i class="fa fa-chevron-down"
+                                aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="history.html">Our History</a></li>
+                            <li><a href="mission.html">Mission & Vision</a></li>
+                            <li><a href="leadership.html">Leadership</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="ubc_cup.html" class="active-underline-ubc">UBC Cup <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="ubc_cup.html#current-season">Current Season</a></li>
+                            <li><a href="ubc_cup.html#cup-schedule">Schedule</a></li>
+                            <li><a href="ubc_cup.html#highlights">Highlights</a></li>
+                            <li><a href="ubc_cup.html#past-winners">Past Winners</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="news.html" class="active-underline-news">News <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="news.html">Home</a></li>
+                            <li><a href="news.html#featured">Featured Story</a></li>
+                            <li><a href="news.html#team-news">Team News</a></li>
+                            <li><a href="news.html#match-report">Club Announcement</a></li>
+                            <li><a href="news.html#upcoming-events">Upcoming Events</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="teams.html" class="active-underline-teams">Teams <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="teams.html">Teams Home</a></li>
+                            <li><a href="teams.html#women">Women's Team</a></li>
+                            <li><a href="teams.html#men">Men's Team</a></li>
+                            <li><a href="teams.html#coaches">Coach</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="players.html" class="active-underline-players">Players <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="players.html">Players Directory</a></li>
+                            <li><a href="players.html#season-leaders">Top Scorers</a></li>
+                            <li><a href="players.html#awards">Awards</a></li>
+                            <li><a href="teams.html">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="schedule.html" class="active-underline-schedule active">Schedule <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i> </a>
+                        <ul class="dropdown">
+                            <li><a href="schedule.html#key-dates">Key Dates</a></li>
+                            <li><a href="schedule.html#league-pass">League Pass Schedule</a></li>
+                            <li><a href="watch.html">Watch</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="watch.html" class="active-underline-watch">Watch <i
+                                class="fa fa-chevron-down" aria-hidden="true" style="font-size: 0.75rem;"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="watch.html#ubc-tv">UBC TV</a></li>
+                            <li><a href="watch.html#featured">Featured</a></li>
+                            <li><a href="watch.html#cup-action">UBC CUP</a></li>
+                            <li><a href="watch.html#watch-highlights">Highlights</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="join_club.html" class="">Join Club</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="right-nav">
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+
+            
+            <div class="ubc-reward-hub">
+                <div class="hub-main">
+                    <i class="fas fa-coins hub-icon-primary"></i>
+                    <span class="hub-points-val">0</span>
+                    <i class="fa fa-chevron-down hub-arrow"></i>
+                </div>
+                <div class="hub-dropdown">
+                    <a href="hoops_game.html" class="hub-item">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Play Hoops Game</span>
+                    </a>
+                    <a href="store.html" class="hub-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>Redeem points</span>
+                    </a>
+                </div>
+            </div>
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+            
+            
+            <button class="nav-league"><a href="league.html">League Pass</a></button>
+            <a href="store.html" class="store-link">Store</a>
+            <a href="sign_in.html" class="signin-link">Sign in</a>
+            
+</div>
+    </div>
+
+    <!-- =================== HERO =================== -->
+    <section class="schedule-hero">
+        <div class="schedule-hero-content">
+            <div class="hero-tag"><i class="fas fa-calendar-alt"></i>&nbsp; Game Schedule</div>
+            <h1>2025–26<br><span>Game</span> Schedule</h1>
+            <p>Stay up-to-date with every UBC game — key dates, league pass fixtures and live watch options all in one
+                place.</p>
+        </div>
+    </section>
+
+    <!-- =================== IN-PAGE TABS =================== -->
+    <nav class="page-tabs" aria-label="Schedule page sections">
+        <div class="tabs-inner">
+            <a class="tab-link active" href="#key-dates">Key Dates</a>
+            <a class="tab-link" href="#league-pass">League Pass Schedule</a>
+            <a class="tab-link" href="#schedule-watch">Watch</a>
+        </div>
+    </nav>
+
+    <!-- =================== KEY DATES =================== -->
+    <section class="section-wrapper" id="key-dates">
+        <div class="section-header">
+            <span class="section-label">Important Milestones</span>
+            <h2>Key Dates</h2>
+            <p>Mark your calendar — these are the most important dates for the 2025–26 UBC season.</p>
+        </div>
+
+        <div class="year-selector">
+            <button class="year-btn active">2025–26</button>
+            <button class="year-btn">2024–25</button>
+            <button class="year-btn">2023–24</button>
+        </div>
+
+        <div class="key-dates-grid">
+
+            <div class="date-card featured">
+                <div class="date-block">
+                    <div class="month">JAN</div>
+                    <div class="day">15</div>
+                </div>
+                <div class="date-info">
+                    <h4>Season Opener — UBC Eagles vs City Hawks</h4>
+                    <p>The official start of the 2025–26 UBC Season. Home Arena, New York · 7:00 PM</p>
+                    <span class="date-badge badge-completed">Completed</span>
+                </div>
+            </div>
+
+            <div class="date-card completed">
+                <div class="date-block">
+                    <div class="month">JAN</div>
+                    <div class="day">28</div>
+                </div>
+                <div class="date-info">
+                    <h4>Women's Division Home Game</h4>
+                    <p>UBC Thunder vs West Tigers · Home Arena · 5:30 PM</p>
+                    <span class="date-badge badge-completed">Completed</span>
+                </div>
+            </div>
+
+            <div class="date-card completed">
+                <div class="date-block">
+                    <div class="month">FEB</div>
+                    <div class="day">5</div>
+                </div>
+                <div class="date-info">
+                    <h4>Alumni Meet &amp; Greet + Pre-Game Ceremony</h4>
+                    <p>Special event celebrating UBC alumni legends. University Hall · 4:00 PM</p>
+                    <span class="date-badge badge-completed">Completed</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">FEB</div>
+                    <div class="day">27</div>
+                </div>
+                <div class="date-info">
+                    <h4>Quarter-Final — Men's Division</h4>
+                    <p>Metro Lions vs Valley Stars · Grand Arena, LA · 6:00 PM</p>
+                    <span class="date-badge badge-upcoming">Upcoming</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">FEB</div>
+                    <div class="day">28</div>
+                </div>
+                <div class="date-info">
+                    <h4>Quarter-Final — Women's Division</h4>
+                    <p>UBC Thunder vs North Stars · Home Arena · 4:30 PM</p>
+                    <span class="date-badge badge-upcoming">Upcoming</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">MAR</div>
+                    <div class="day">7</div>
+                </div>
+                <div class="date-info">
+                    <h4>Semi-Final Weekend</h4>
+                    <p>Best 4 teams compete across two days. Home Arena &amp; East Coliseum · TBD</p>
+                    <span class="date-badge badge-upcoming">Upcoming</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">MAR</div>
+                    <div class="day">15</div>
+                </div>
+                <div class="date-info">
+                    <h4>🏆 UBC Cup Final</h4>
+                    <p>Championship game — top men's and women's teams face off. UBC Home Arena · 6:00 PM</p>
+                    <span class="date-badge badge-featured">⭐ Grand Final</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">MAR</div>
+                    <div class="day">20</div>
+                </div>
+                <div class="date-info">
+                    <h4>Awards Gala &amp; Season Wrap-Up Ceremony</h4>
+                    <p>MVP, Best Defender, Coach of the Year and more awards. University Hall · 7:00 PM</p>
+                    <span class="date-badge badge-upcoming">Upcoming</span>
+                </div>
+            </div>
+
+            <div class="date-card upcoming">
+                <div class="date-block">
+                    <div class="month">APR</div>
+                    <div class="day">1</div>
+                </div>
+                <div class="date-info">
+                    <h4>Summer Camp Registration Opens</h4>
+                    <p>Annual basketball training camp for all students. Register online from this date.</p>
+                    <span class="date-badge badge-upcoming">Registration</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =================== LEAGUE PASS SCHEDULE =================== -->
+    <section class="section-wrapper alt-bg" id="league-pass">
+        <div class="section-header">
+            <span class="section-label">Premium Access</span>
+            <h2>League Pass Schedule</h2>
+            <p>Watch every game live or on-demand with the UBC League Pass. Never miss a moment.</p>
+        </div>
+
+        <!-- League Pass Banner -->
+        <div class="lp-hero-banner">
+            <div class="lp-hero-text">
+                <h3>🎟️ UBC League Pass</h3>
+                <h2>Watch Every Game,<br>Anytime, Anywhere</h2>
+                <p>Get exclusive access to live games, replays, extended highlights, behind-the-scenes content and more.
+                    Upgrade your fan experience today.</p>
+            </div>
+            <div class="lp-hero-action">
+                <div class="price-tag">
+                    <span class="price-amount">$9.99</span>
+                    <span class="price-period">per month · cancel anytime</span>
+                </div>
+                <button class="btn-lp"><i class="fas fa-bolt"></i> &nbsp;Get League Pass</button>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="lp-features">
+            <div class="lp-feature">
+                <div class="feature-icon">📺</div>
+                <div>
+                    <h4>Live HD Streaming</h4>
+                    <p>Watch every game live in high definition on any device.</p>
+                </div>
+            </div>
+            <div class="lp-feature">
+                <div class="feature-icon">🔁</div>
+                <div>
+                    <h4>Full Game Replays</h4>
+                    <p>Missed a game? Watch full replays available after the final buzzer.</p>
+                </div>
+            </div>
+            <div class="lp-feature">
+                <div class="feature-icon">📊</div>
+                <div>
+                    <h4>Live Stats &amp; Analytics</h4>
+                    <p>Real-time player stats, team analytics and play-by-play data.</p>
+                </div>
+            </div>
+            <div class="lp-feature">
+                <div class="feature-icon">🎬</div>
+                <div>
+                    <h4>Exclusive Highlights</h4>
+                    <p>Premium highlight packages and extended edit content.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Schedule Table -->
+        <div class="lp-schedule-table-wrapper">
+            <table class="lp-table">
+                <thead>
+                    <tr>
+                        <th>Date &amp; Time</th>
+                        <th>Home Team</th>
+                        <th>Away Team</th>
+                        <th>Venue</th>
+                        <th>Status</th>
+                        <th>Watch</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Feb 24, 2026 · 7:00 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="UBC Eagles">
+                                <span>UBC Eagles</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo3.jpg" alt="City Hawks">
+                                <span>City Hawks</span>
+                            </div>
+                        </td>
+                        <td>Home Arena</td>
+                        <td><span class="status-chip chip-live">🔴 Live</span></td>
+                        <td><a href="watch.html" style="color:#ff6b35;font-weight:700;">Watch →</a></td>
+                    </tr>
+                    <tr>
+                        <td>Feb 27, 2026 · 6:00 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo4.jpg" alt="Metro Lions">
+                                <span>Metro Lions</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo5.jpg" alt="Valley Stars">
+                                <span>Valley Stars</span>
+                            </div>
+                        </td>
+                        <td>Grand Arena, LA</td>
+                        <td><span class="status-chip chip-upcoming">Upcoming</span></td>
+                        <td><a href="league.html" style="color:#1565c0;font-weight:700;">Buy Pass</a></td>
+                    </tr>
+                    <tr>
+                        <td>Feb 28, 2026 · 4:30 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="UBC Thunder">
+                                <span>UBC Thunder</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo6.jpg" alt="North Stars">
+                                <span>North Stars</span>
+                            </div>
+                        </td>
+                        <td>Home Arena</td>
+                        <td><span class="status-chip chip-upcoming">Upcoming</span></td>
+                        <td><a href="league.html" style="color:#1565c0;font-weight:700;">Buy Pass</a></td>
+                    </tr>
+                    <tr>
+                        <td>Feb 20, 2026 · 7:00 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo7.jpg" alt="River Wolves">
+                                <span>River Wolves</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="UBC Eagles">
+                                <span>UBC Eagles</span>
+                            </div>
+                        </td>
+                        <td>East Arena</td>
+                        <td><span class="status-chip chip-final">Final 52–78</span></td>
+                        <td><a href="watch.html" style="color:#2e7d32;font-weight:700;">Recap →</a></td>
+                    </tr>
+                    <tr>
+                        <td>Feb 22, 2026 · 5:00 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo8.jpg" alt="East Fury">
+                                <span>East Fury</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="UBC Thunder">
+                                <span>UBC Thunder</span>
+                            </div>
+                        </td>
+                        <td>East Coliseum</td>
+                        <td><span class="status-chip chip-final">Final 68–74</span></td>
+                        <td><a href="watch.html" style="color:#2e7d32;font-weight:700;">Recap →</a></td>
+                    </tr>
+                    <tr>
+                        <td>Mar 7, 2026 · TBD</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="TBD">
+                                <span>TBD (Semi-Final)</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/logo2.jpg" alt="TBD">
+                                <span>TBD (Semi-Final)</span>
+                            </div>
+                        </td>
+                        <td>Home Arena</td>
+                        <td><span class="status-chip chip-upcoming">Upcoming</span></td>
+                        <td><a href="league.html" style="color:#1565c0;font-weight:700;">Buy Pass</a></td>
+                    </tr>
+                    <tr>
+                        <td>Mar 15, 2026 · 6:00 PM</td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/UBC-logo.png" alt="TBD">
+                                <span>🏆 CUP FINAL</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="team-cell">
+                                <img src="assets/trophy.png" alt="TBD">
+                                <span>TBD Champion</span>
+                            </div>
+                        </td>
+                        <td>UBC Home Arena</td>
+                        <td><span class="status-chip chip-upcoming">Grand Final</span></td>
+                        <td><a href="league.html" style="color:#1565c0;font-weight:700;">Buy Pass</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- =================== WATCH OPTIONS =================== -->
+    <section class="section-wrapper dark-bg" id="schedule-watch">
+        <div class="section-header">
+            <span class="section-label">Never Miss a Game</span>
+            <h2>Ways to Watch</h2>
+            <p>Choose the best option to catch every UBC game live or on-demand.</p>
+        </div>
+
+        <div class="watch-options-grid">
+            <div class="watch-option-card">
+                <span class="watch-option-icon">📺</span>
+                <h3>UBC TV</h3>
+                <p>Stream live and on-demand content directly on the UBC TV platform. Full HD with multi-camera views.
+                </p>
+                <a href="watch.html#ubc-tv" class="btn-watch-option">Open UBC TV</a>
+            </div>
+            <div class="watch-option-card">
+                <span class="watch-option-icon">🎟️</span>
+                <h3>League Pass</h3>
+                <p>Unlock all games, replays, stats and premium features with the UBC League Pass subscription.</p>
+                <a href="league.html" class="btn-watch-option">Get League Pass</a>
+            </div>
+            <div class="watch-option-card">
+                <span class="watch-option-icon">📱</span>
+                <h3>Mobile App</h3>
+                <p>Download the UBC app and watch on your phone or tablet. Available on iOS &amp; Android.</p>
+                <a href="#" class="btn-watch-option">Download App</a>
+            </div>
+            <div class="watch-option-card">
+                <span class="watch-option-icon">🎮</span>
+                <h3>Smart TV &amp; Console</h3>
+                <p>Cast or stream UBC games on your smart TV, PlayStation, Xbox or Apple TV.</p>
+                <a href="#" class="btn-watch-option">See Devices</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== FOOTER =================== -->
+    <footer>
+        <section class="footer-section">
+            <div class="first-row">
+                <p>UNIVERSITY BASKETBALL CLUB</p><br>
+                <pre>
+The University Basketball Club (UBC)
+is a premier collegiate basketball
+program dedicated to excellence, teamwork,
+and personal growth. Founded over a decade
+ago, we've grown into one of the most
+competitive and respected clubs on campus.</pre>
+            </div>
+            <div class="second-row">
+                <p>QUICK LINKS</p><br>
+                <div class="footer-links-list">
+                    <a href="teams.html" id="footer-ouick-links">Our Teams</a><br>
+                    <a href="ubc_cup.html" id="footer-ouick-links">UBC Cup</a><br>
+                    <a href="news.html" id="footer-ouick-links">Latest News</a><br>
+                    <a href="schedule.html" id="footer-ouick-links">Schedule</a><br>
+                    <a href="watch.html" id="footer-ouick-links">Watch Live</a><br>
+                    <a href="join_club.html" id="footer-ouick-links">Join Us</a><br>
+                    <a href="sign_in.html" id="footer-ouick-links">Contact</a>
+            
+                </div>
+            </div>
+            </div>
+            <div class="third-row">
+                <p>CONTACT INFO</p><br>
+                <pre>University Basketball Club,
+New York, USA
+
+Email: <span style="color:#4fc3f7;">info@ubcbasketball.com</span>
+Phone: +1 (22) 123-4567
+Location: University College
+New York, USA</pre>
+            </div>
+            <div class="fourth-row">
+                <p>FOLLOW US</p><br>
+                <pre>Stay connected with UBC on social
+media for the latest updates and
+behind the scenes content.</pre>
+            </div>
+            <div class="fifth-row">
+                <pre>Customer Support</pre>
+                <span style="color:#4fc3f7;">customersupport@gmail.com</span>
+            </div>
+        <div class="sixth-row">
+            <p>OUR LOCATION</p><br>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1992.110594301!2d101.69931726058097!3d3.0485646342603407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc362abd08e7d3%3A0x232e1ff54020349a!2sAsia%20Pacific%20University%20of%20Technology%20%26%20Innovation%20(APU)!5e0!3m2!1sen!2smy!4v1740427382023!5m2!1sen!2smy" width="200" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        </section><br>
+        <hr style="margin-left:4%;margin-right:3%;border-color:#222;">
+
+        
+
+        <div class="last-column-footer">
+            © 2026 University Basketball Club. All Rights Reserved
+            <p>Privacy Policy | USA | Privacy Statement | Colorado Consumer | Privacy Statement | California Consumer
+                Privacy Statement | Terms of Use | Cookie Policy | Accessibility and Captions | Customer Support |
+                Manage Preferences</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/nba" target="_blank" aria-label="Facebook"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/nba/" target="_blank" aria-label="Instagram"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://snapchat.com" target="_blank" aria-label="Snapchat"><i
+                        class="fab fa-snapchat-ghost"></i></a>
+                <a href="https://x.com" target="_blank" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i
+                        class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll to top
+        const scrollBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            scrollBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+        });
+        scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // Active tab tracking on scroll
+        const tabs = document.querySelectorAll('.tab-link');
+        const sections = ['key-dates', 'league-pass', 'schedule-watch'].map(id => document.getElementById(id));
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(s => {
+                if (s && window.scrollY >= s.offsetTop - 200) current = s.id;
+            });
+            tabs.forEach(t => {
+                t.classList.remove('active');
+                if (t.getAttribute('href') === '#' + current) t.classList.add('active');
+            });
+        });
+
+        // Year buttons
+        document.querySelectorAll('.year-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.year-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+
+        // Nav hide on scroll
+        let lastY = 0;
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.nav');
+            const current = window.scrollY;
+            if (current > lastY && current > 100) nav.classList.add('nav-hidden');
+            else nav.classList.remove('nav-hidden');
+            lastY = current;
+        });
+    </script>
+
+    <script src="script_file/chatbot.js"></script>
+
+<script>
+(function() {
+    // Hamburger toggle
+    var hambBtn = document.getElementById('hamburger-btn');
+    var centerNav = document.querySelector('.center-nav');
+    if (hambBtn && centerNav) {
+        hambBtn.addEventListener('click', function () {
+            centerNav.classList.toggle('active');
+            var icon = hambBtn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+        // Close when any link is clicked
+        centerNav.querySelectorAll('a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                centerNav.classList.remove('active');
+                var icon = hambBtn.querySelector('i');
+                if (icon) {
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                }
+            });
+        });
+    }
+
+    // Dropdown toggle on tap (mobile)
+    document.querySelectorAll('.has-dropdown').forEach(function(item) {
+        var link = item.querySelector(':scope > a');
+        if (link) {
+            link.addEventListener('click', function(e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    item.classList.toggle('open');
+                }
+            });
+        }
+    });
+})();
+</script>
+
+
+<script>
+/* ── UBC Mobile Nav ── */
+(function () {
+    function initMobileNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var nav = document.querySelector('.center-nav');
+        if (!btn || !nav) return;
+
+        btn.addEventListener('click', function () {
+            nav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) { icon.classList.toggle('fa-bars'); icon.classList.toggle('fa-times'); }
+        });
+
+        nav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    nav.classList.remove('active');
+                    var icon = btn.querySelector('i');
+                    if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                }
+            });
+        });
+
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var link = item.querySelector(':scope > a');
+            if (!link) return;
+            link.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    // Close siblings
+                    document.querySelectorAll('.has-dropdown.open').forEach(function (other) {
+                        if (other !== item) other.classList.remove('open');
+                    });
+                    item.classList.toggle('open');
+                }
+            });
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMobileNav);
+    } else {
+        initMobileNav();
+    }
+})();
+</script>
+
+<script>
+/* UBC-NAV-MOBILE-v3 - DO NOT DUPLICATE */
+(function () {
+    function initNav() {
+        var btn = document.getElementById('hamburger-btn');
+        var centerNav = document.querySelector('.center-nav');
+        if (!btn || !centerNav) return;
+
+        // Toggle full nav open/close
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            centerNav.classList.toggle('active');
+            var icon = btn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            }
+        });
+
+        // Close nav when a non-dropdown link is clicked
+        centerNav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1024) {
+                    // Only close if it is NOT a dropdown trigger
+                    var parentLi = a.parentElement;
+                    var isDropdownTrigger = parentLi && parentLi.classList.contains('has-dropdown');
+                    if (!isDropdownTrigger) {
+                        centerNav.classList.remove('active');
+                        var icon = btn.querySelector('i');
+                        if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+                    }
+                }
+            });
+        });
+
+        // Dropdown tap-to-open (uses .active class - matches existing CSS)
+        document.querySelectorAll('.has-dropdown').forEach(function (item) {
+            var trigger = item.querySelector(':scope > a');
+            if (!trigger) return;
+            trigger.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1024) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var isOpen = item.classList.contains('active');
+                    // Close all open dropdowns first
+                    document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                        o.classList.remove('active');
+                    });
+                    // Toggle clicked one
+                    if (!isOpen) {
+                        item.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Close nav when clicking outside
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('.nav')) {
+                centerNav.classList.remove('active');
+                document.querySelectorAll('.has-dropdown.active').forEach(function (o) {
+                    o.classList.remove('active');
+                });
+                var icon = btn.querySelector('i');
+                if (icon) { icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }
+            }
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initNav);
+    } else {
+        initNav();
+    }
+})();
+</script>
+<button class="scroll-to-top" id="scrollTopBtn" title="Scroll to Top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 15l-6-6-6 6"></path>
+            </svg>
+        </button>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+
+</html>

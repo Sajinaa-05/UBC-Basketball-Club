@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--Link  for iconscout-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+
+
+
+    <title>News</title>
+    <link rel="stylesheet" href="/css_/read1.css">
+</head>
+<body>
+    <p>.</p><a href="news.html" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i>&nbsp; &nbsp; back
+        to News</a>
+    <section class="news-section">
+        <div class="news-image"><img src="/assets/news1.png" alt="event1"></div>
+
+        <div class="news-content">
+            <div class="category">Upcoming</div>
+            <div class="date">February 5, 2026</div>
+
+            <h1 class="headline">Alumni Meet & Greet</h1>
+
+            <div class="description">
+                <p>The University Basketball Club is excited to host a special <span class="highlight">Alumni Meet & Greet</span> evening, bringing together current players, coaches, students, faculty, and our distinguished alumni for an unforgettable night of connection, inspiration, and shared memories.</p>
+
+                <p>This event offers a unique opportunity to network with successful former players who have gone on to achieve great things in basketball, business, academics, and beyond. Expect engaging panel discussions, Q&A sessions, personal stories from alumni about their journeys with the club, and valuable insights on leadership, perseverance, teamwork, and transitioning from college sports to professional life.</p>
+
+                <p>Captain <span class="highlight">Aashutosh</span>, <span class="highlight">Prunk</span>, and the current squad will be present to meet alumni, share updates on the team’s season progress, and hear firsthand advice from those who’ve worn the same jersey. Light refreshments, photo opportunities, and plenty of time for casual conversations will make this a warm, welcoming gathering.</p>
+
+                <p>Whether you’re a recent graduate staying connected, an alum from years past, or a current student looking to build meaningful relationships and gain career guidance — this is the perfect event to strengthen the University Basketball family bond.</p>
+
+                <p><strong>Event Details:</strong><br>
+                • Date: February 5, 2026<br>
+                • Time: 6:00 PM – 9:00 PM<br>
+                • Venue: University Sports Complex / Main Auditorium (TBC)<br>
+                • Dress: Smart casual / University colors encouraged<br>
+                • RSVP: Required via club social media link, university sports portal, or official WhatsApp group (limited spots – register early!)</p>
+
+                <p>Don’t miss this chance to reconnect, learn from those who’ve walked the path before you, and celebrate the enduring spirit of our basketball program. Bring your energy, questions, and pride — let’s make this evening one to remember.</p>
+
+                <p>Updates, confirmed venue details, alumni spotlights, and registration links will be shared soon on the club’s social media channels, university sports portal, and official WhatsApp groups. Stay tuned!</p>
+
+                <p>One team. One legacy. See you there.</p>
+            </div>
+        </div>
+        <div class="related-section">
+            <h3 class="related-title">Related Stories</h3>
+            <div class="related-grid">
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Players Lead Community Clean-Up Drive</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Club Hosts Charity Sports Event</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+                <div class="related-card" onclick="location.href='news.html'">
+                    <h4>Basketball Skills Workshop for Students</h4>
+                    <span>Jan 22, 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script_file/chatbot.js"></script>
+
+    
+    <script>
+        // Global UBC Rewards Sync
+        (function() {
+            function sync() {
+                const points = localStorage.getItem('ubc_reward_points') || 0;
+                const displays = document.querySelectorAll('.hub-points-val');
+                displays.forEach(d => d.innerText = points);
+                
+                // Contextual Icon Switching
+                const icon = document.querySelector('.hub-icon-primary');
+                if (icon) {
+                    if (window.location.pathname.includes('store.html')) {
+                        icon.className = 'fas fa-coins hub-icon-primary'; // Show Coins in store
+                    } else {
+                        icon.className = 'fas fa-volleyball-ball hub-icon-primary'; // Show Ball elsewhere
+                    }
+                }
+            }
+            window.addEventListener('load', sync);
+            window.addEventListener('focus', sync);
+            sync();
+        })();
+    </script>
+</body>
+</html>
