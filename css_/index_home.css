@@ -1248,6 +1248,21 @@ footer {
     margin-left: 0;
 }
 
+/*footer Quicks Links*/
+#footer-ouick-links{
+    text-decoration: none;
+    color: rgb(236, 228, 228);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    cursor: pointer;
+    font-size: 0.75rem;
+    top: -5%px;
+}
+#footer-ouick-links:hover{
+    color: orange;
+}
+
+
 /*Upcomming Events*/
 
 .t-whole {
